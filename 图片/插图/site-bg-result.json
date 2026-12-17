@@ -1,0 +1,21 @@
+{
+  "prompt": "A soft, cozy, comfortable all-over background illustration for a food-culture website. Warm creamy ivory base with gentle pale apricot, butter yellow, soft peach and a few hints of mint green watercolor-like washes. Delicate, very light hand-drawn kawaii doodles scattered evenly across the whole canvas with lots of breathing room: tiny bamboo steamer with dumplings, a cute chibi roast goose, teapot, rice noodle roll, lychee, red kapok flowers, fluffy clouds, little stars, tiny waves and a small Canton Tower silhouette. Thin muted warm-brown outlines, pastel flat colors, very low contrast, airy, calm and soothing, childlike picture-book style. Small motifs only, no large central objects, no text, no letters, no numbers, no logos, no watermark, no border. Wide 3:2 landscape, balanced pattern across the entire image.",
+  "result": {
+    "ok": true,
+    "bytes": 2188101,
+    "seconds": 45.5,
+    "usage": {
+      "input_tokens": 186,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 186
+      },
+      "output_tokens": 1372,
+      "output_tokens_details": {
+        "image_tokens": 1372,
+        "text_tokens": 0
+      },
+      "total_tokens": 1558
+    }
+  }
+}

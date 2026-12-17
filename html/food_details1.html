@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>广式粥品_美食详情</title>
+    <link rel="stylesheet" href="../CSS/food-details1.css">
+    <link rel="stylesheet" href="../CSS/site-bg.css">
+</head>
+<body>
+
+    <!-- 顶部大图 -->
+    <div class="hero"></div>
+
+    <!-- 主导航 -->
+    <nav class="navbar" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="contents.html">目录</a></li>
+            <li><a href="food_map.html">美食地图</a></li>
+            <li><a href="Featured_cuisine.html" aria-current="page">特色美食</a></li>
+            <li><a href="Personal Profile.html">团队介绍</a></li>
+            <li><a href="material_sources.html">素材来源</a></li>
+        </ul>
+    </nav>
+
+    <!-- 标题与导语 -->
+    <header class="page-header">
+        <h1 class="page-title">广式粥品</h1>
+
+        <div class="intro">
+            <p>
+                广式粥品讲究<strong>米粒开花、粥底绵滑</strong>。肉、鱼、皮蛋都能入粥，
+                皮蛋瘦肉粥、及第粥、艇仔粥、牛肉粥是常见的几款，从早餐到宵夜都有人吃。
+            </p>
+        </div>
+    </header>
+
+    <!-- 皮蛋瘦肉粥 -->
+    <section class="food-block">
+        <div class="banner-dish banner-pidan"></div>
+
+        <div class="container">
+            <h1>皮蛋瘦肉粥</h1>
+
+            <div class="content">
+                <p>
+                    皮蛋瘦肉粥是广式粥品里最常见的一款，粥底用粘米加少量油盐提前腌好，
+                    用明火煮到米粒开花、粥变绵滑。
+                    皮蛋切块先下锅滚出香味，瘦肉切丝略腌后生滚断生，
+                    加姜丝去腥、撒葱花提香，出锅时粥面浮着一层米油。
+                    粥喝起来咸鲜绵软，皮蛋和瘦肉的味道会融在一起。
+                </p>
+
+                <!-- 粥店与预约 -->
+                <div class="tea-spot-row">
+                    <section class="tea-spot" aria-labelledby="pidan-spot-title">
+                        <h2 id="pidan-spot-title">经典粥店</h2>
+                        <img src="../图片/皮bg.jpg" alt="广州皮蛋瘦肉粥推荐店" loading="lazy">
+                        <p>伍湛记、林记粥粉面等老铺，粥底绵、料头足，早上七点就开始排队。</p>
+                    </section>
+
+                    <form class="reservation-form">
+                        <h2>皮蛋瘦肉粥预约</h2>
+                        <div class="reservation-field">
+                            <label for="pd-nickname">昵称</label>
+                            <input id="pd-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="pd-phone">电话</label>
+                            <input id="pd-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="pd-store">预约门店</label>
+                            <select id="pd-store" name="store" required>
+                                <option value="" selected disabled>请选择门店</option>
+                                <option value="伍湛记">伍湛记</option>
+                                <option value="林记粥粉面">林记粥粉面</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="pd-type">粥品</label>
+                            <select id="pd-type" name="type" required>
+                                <option value="" selected disabled>请选择你要的粥品</option>
+                                <option value="招牌皮蛋瘦肉粥">招牌皮蛋瘦肉粥</option>
+                                <option value="皮蛋瘦肉粥配油条">皮蛋瘦肉粥配油条</option>
+                                <option value="咸蛋瘦肉粥">咸蛋瘦肉粥</option>
+                                <option value="皮蛋咸猪骨粥">皮蛋咸猪骨粥</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="pd-time">预约时间</label>
+                            <input id="pd-time" name="time" type="datetime-local" required>
+                        </div>
+                        <button class="reservation-submit" type="submit">提交预约</button>
+                    </form>
+                </div>
+
+                <!-- 常见吃法 -->
+                <section class="dim-sum-box" aria-labelledby="pidan-card-title">
+                    <h2 id="pidan-card-title">皮蛋瘦肉粥的常见吃法</h2>
+                    <div class="dim-sum-grid">
+                        <!-- 招牌皮蛋瘦肉粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/皮-m.jpg">
+    <img src="../图片/皮.jpg" alt="招牌皮蛋瘦肉粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>招牌皮蛋瘦肉粥</h3>
+                                <p>粥底绵滑，皮蛋块与瘦肉丝同滚，加姜丝葱花。
+                                    咸鲜适中，是最标准的广式做法。</p>
+                            </div>
+                        </article>
+                        <!-- 配油条同吃 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/皮2-m.jpg">
+    <img src="../图片/皮2.jpg" alt="皮蛋瘦肉粥配油条" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>配油条同吃</h3>
+                                <p>油条撕成小段泡进粥里，吸饱粥汁后半脆半软。
+                                    老广早餐的固定搭配，一口粥一口油条。</p>
+                            </div>
+                        </article>
+                        <!-- 咸蛋瘦肉粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/皮3-m.jpg">
+    <img src="../图片/皮3.jpg" alt="咸蛋瘦肉粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>咸蛋瘦肉粥</h3>
+                                <p>把皮蛋换成咸蛋黄，粥身更咸香，蛋黄融进粥底。
+                                    口味偏重的人常点这一款。</p>
+                            </div>
+                        </article>
+                        <!-- 皮蛋咸猪骨粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/粥-皮蛋咸猪骨粥-m.jpg">
+    <img src="../图片/粥-皮蛋咸猪骨粥.jpg" alt="皮蛋咸猪骨粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>皮蛋咸猪骨粥</h3>
+                                <p>先煲咸猪骨出味，再下皮蛋，粥底更浓。
+                                    天气冷的时候喝一碗，很暖。</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- 及第粥 -->
+    <section class="food-block">
+        <div class="banner-dish banner-jidi"></div>
+
+        <div class="container">
+            <h1>及第粥</h1>
+
+            <div class="content">
+                <p>
+                    及第粥又称“状元及第粥”，是老西关一带常见的传统早餐。
+                    以猪瘦肉丸、猪肝片、猪粉肠为料，配白粥底生滚而成，
+                    内脏处理得干净，粥底吸收了肉汁，吃起来鲜而不腥。
+                    相传此粥与科举有关，取“高中及第”的好彩头，
+                    现在也有人图个吉利会点。
+                </p>
+
+                <!-- 粥店与预约 -->
+                <div class="tea-spot-row">
+                    <section class="tea-spot" aria-labelledby="jidi-spot-title">
+                        <h2 id="jidi-spot-title">经典粥店</h2>
+                        <img src="../图片/及第粥.jpg" alt="广州及第粥推荐店" loading="lazy">
+                        <p>伍湛记的及第粥很有名，肝、粉肠、肉丸三样都有。考前吃一碗图个好彩头。</p>
+                    </section>
+
+                    <form class="reservation-form">
+                        <h2>及第粥预约</h2>
+                        <div class="reservation-field">
+                            <label for="jd-nickname">昵称</label>
+                            <input id="jd-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="jd-phone">电话</label>
+                            <input id="jd-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="jd-store">预约门店</label>
+                            <select id="jd-store" name="store" required>
+                                <option value="" selected disabled>请选择门店</option>
+                                <option value="伍湛记">伍湛记</option>
+                                <option value="西关粥档">西关粥档</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="jd-type">粥品</label>
+                            <select id="jd-type" name="type" required>
+                                <option value="" selected disabled>请选择你要的粥品</option>
+                                <option value="状元及第粥">状元及第粥</option>
+                                <option value="猪肝粥">猪肝粥</option>
+                                <option value="粉肠粥">粉肠粥</option>
+                                <option value="肉丸粥">肉丸粥</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="jd-time">预约时间</label>
+                            <input id="jd-time" name="time" type="datetime-local" required>
+                        </div>
+                        <button class="reservation-submit" type="submit">提交预约</button>
+                    </form>
+                </div>
+
+                <!-- 常见吃法 -->
+                <section class="dim-sum-box" aria-labelledby="jidi-card-title">
+                    <h2 id="jidi-card-title">及第粥三宝与延伸</h2>
+                    <div class="dim-sum-grid">
+                        <!-- 状元及第粥 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/粥-状元及第粥.jpg" alt="状元及第粥" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>状元及第粥</h3>
+                                <p>肉丸、猪肝、粉肠都有，粥底绵滑。
+                                    料给得足，也不怎么腥。</p>
+                            </div>
+                        </article>
+                        <!-- 猪肝粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/粥-猪肝粥-m.jpg">
+    <img src="../图片/粥-猪肝粥.jpg" alt="猪肝粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>猪肝粥</h3>
+                                <p>猪肝切薄片，滚粥一烫即熟，口感嫩爽。
+                                    配油条和葱花也好吃。</p>
+                            </div>
+                        </article>
+                        <!-- 粉肠粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/粥-粉肠粥-m.jpg">
+    <img src="../图片/粥-粉肠粥.jpg" alt="粉肠粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>粉肠粥</h3>
+                                <p>猪粉肠处理干净后切段入粥，爽口带嚼劲。
+                                    喜欢吃内脏的人常点。</p>
+                            </div>
+                        </article>
+                        <!-- 肉丸粥 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/粥-肉丸粥.jpg" alt="肉丸粥" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>肉丸粥</h3>
+                                <p>猪肉丸煮熟后会浮起来，口感滑弹。
+                                    味道清淡，老人小孩也能吃。</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- 艇仔粥 -->
+    <section class="food-block">
+        <div class="banner-dish banner-tingzai"></div>
+
+        <div class="container">
+            <h1>艇仔粥</h1>
+
+            <div class="content">
+                <p>
+                    艇仔粥源自珠江水上人家（疍家）的小艇，最初是船家现滚现卖的一碗粥。
+                    粥底配鱼片、虾仁、螺肉、浮皮，再加炸花生、油条丝、蛋皮、葱花，
+                    料给得多，吃起来清爽，口感也丰富。
+                    现在荔枝湾和西关一带还能吃到。
+                </p>
+
+                <!-- 粥店与预约 -->
+                <div class="tea-spot-row">
+                    <section class="tea-spot" aria-labelledby="tingzai-spot-title">
+                        <h2 id="tingzai-spot-title">经典粥店</h2>
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/艇仔粥-m.jpg">
+    <img src="../图片/艇仔粥.jpg" alt="广州艇仔粥推荐店" loading="lazy"></picture>
+                        <p>荔湾和西关有很多老字号粥档，点都德也有荔湾艇仔粥。</p>
+                    </section>
+
+                    <form class="reservation-form">
+                        <h2>艇仔粥预约</h2>
+                        <div class="reservation-field">
+                            <label for="tz-nickname">昵称</label>
+                            <input id="tz-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="tz-phone">电话</label>
+                            <input id="tz-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="tz-store">预约门店</label>
+                            <select id="tz-store" name="store" required>
+                                <option value="" selected disabled>请选择门店</option>
+                                <option value="荔湾艇仔粥">荔湾艇仔粥</option>
+                                <option value="点都德">点都德</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="tz-type">粥品</label>
+                            <select id="tz-type" name="type" required>
+                                <option value="" selected disabled>请选择你要的粥品</option>
+                                <option value="传统艇仔粥">传统艇仔粥</option>
+                                <option value="荔湾艇仔粥">荔湾艇仔粥</option>
+                                <option value="鱼片粥">鱼片粥</option>
+                                <option value="海鲜粥">海鲜粥</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="tz-time">预约时间</label>
+                            <input id="tz-time" name="time" type="datetime-local" required>
+                        </div>
+                        <button class="reservation-submit" type="submit">提交预约</button>
+                    </form>
+                </div>
+
+                <!-- 常见吃法 -->
+                <section class="dim-sum-box" aria-labelledby="tingzai-card-title">
+                    <h2 id="tingzai-card-title">艇仔粥的不同版本</h2>
+                    <div class="dim-sum-grid">
+                        <!-- 荔湾艇仔粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/粥-荔湾艇仔粥-m.jpg">
+    <img src="../图片/粥-荔湾艇仔粥.jpg" alt="荔湾艇仔粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>荔湾艇仔粥</h3>
+                                <p>花生、油条、浮皮、蛋丝铺满碗面。
+                                    配料比较全。</p>
+                            </div>
+                        </article>
+                        <!-- 传统艇仔粥 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/粥-传统艇仔粥.jpg" alt="传统艇仔粥" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>传统艇仔粥</h3>
+                                <p>鱼片、虾仁、螺肉打底，粥底清鲜。
+                                    一碗里料很多，有时配料看着比粥还多。</p>
+                            </div>
+                        </article>
+                        <!-- 鱼片粥 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/粥-鱼片粥.jpg" alt="鱼片粥" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>鱼片粥</h3>
+                                <p>鲩鱼片切得很薄，放进滚粥里烫一下就熟。
+                                    配姜丝和葱花，味道比较清淡。</p>
+                            </div>
+                        </article>
+                        <!-- 海鲜粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/粥-海鲜粥-m.jpg">
+    <img src="../图片/粥-海鲜粥.jpg" alt="海鲜粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>海鲜粥</h3>
+                                <p>加虾、蟹和贝类一起煮，海鲜味会更重。
+                                    广东沿海一带常见这种做法。</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- 牛肉粥 -->
+    <section class="food-block">
+        <div class="banner-dish banner-niurou"></div>
+
+        <div class="container">
+            <h1>牛肉粥</h1>
+
+            <div class="content">
+                <p>
+                    牛肉粥以嫩牛肉片生滚入粥，粥底绵密、汤色清亮。
+                    牛肉提前用生抽、生粉略腌，入滚粥中一烫即熟，保持滑嫩不老；
+                    出锅撒姜丝葱花，可配油条、咸煎饼同吃。
+                    牛肉粥味道清淡，宵夜档里很常见。
+                </p>
+
+                <!-- 粥店与预约 -->
+                <div class="tea-spot-row">
+                    <section class="tea-spot" aria-labelledby="niurou-spot-title">
+                        <h2 id="niurou-spot-title">经典粥店</h2>
+                        <img src="../图片/牛肉粥.jpg" alt="广州牛肉粥推荐店" loading="lazy">
+                        <p>夜宵档口的生滚牛肉粥很常见，配一根油条吃。</p>
+                    </section>
+
+                    <form class="reservation-form">
+                        <h2>牛肉粥预约</h2>
+                        <div class="reservation-field">
+                            <label for="nr-nickname">昵称</label>
+                            <input id="nr-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="nr-phone">电话</label>
+                            <input id="nr-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="nr-store">预约门店</label>
+                            <select id="nr-store" name="store" required>
+                                <option value="" selected disabled>请选择门店</option>
+                                <option value="夜宵粥档">夜宵粥档</option>
+                                <option value="林记粥粉面">林记粥粉面</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="nr-type">粥品</label>
+                            <select id="nr-type" name="type" required>
+                                <option value="" selected disabled>请选择你要的粥品</option>
+                                <option value="生滚牛肉粥">生滚牛肉粥</option>
+                                <option value="牛腩粥">牛腩粥</option>
+                                <option value="牛肉窝蛋粥">牛肉窝蛋粥</option>
+                                <option value="牛肉丸粥">牛肉丸粥</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="nr-time">预约时间</label>
+                            <input id="nr-time" name="time" type="datetime-local" required>
+                        </div>
+                        <button class="reservation-submit" type="submit">提交预约</button>
+                    </form>
+                </div>
+
+                <!-- 常见吃法 -->
+                <section class="dim-sum-box" aria-labelledby="niurou-card-title">
+                    <h2 id="niurou-card-title">牛肉粥的不同做法</h2>
+                    <div class="dim-sum-grid">
+                        <!-- 生滚牛肉粥 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/粥-生滚牛肉粥.jpg" alt="生滚牛肉粥" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>生滚牛肉粥</h3>
+                                <p>腌好的牛肉片放进滚粥里烫熟就捞起，口感嫩滑。
+                                    这是最常见的做法。</p>
+                            </div>
+                        </article>
+                        <!-- 牛腩粥 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/粥-牛腩粥.jpg" alt="牛腩粥" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>牛腩粥</h3>
+                                <p>牛腩先焖到软烂，再连汁入粥。
+                                    肉香浓、粥身厚，适合冷天吃。</p>
+                            </div>
+                        </article>
+                        <!-- 牛肉窝蛋粥 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/粥-牛肉窝蛋粥-m.jpg">
+    <img src="../图片/粥-牛肉窝蛋粥.jpg" alt="牛肉窝蛋粥" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>牛肉窝蛋粥</h3>
+                                <p>粥滚好后打一只生鸡蛋窝进碗心，靠余温焖熟。
+                                    蛋液拌开，粥更滑更香。</p>
+                            </div>
+                        </article>
+                        <!-- 牛肉丸粥 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/粥-牛肉丸粥.jpg" alt="牛肉丸粥" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>牛肉丸粥</h3>
+                                <p>手打牛肉丸切花刀下锅，弹牙多汁。
+                                    怕鱼刺的人也可以点这一款。</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- 返回链接 -->
+    <div class="container">
+        <div class="back-link">
+            <a href="Featured_cuisine.html">&larr; 返回特色美食</a>
+            <span class="sep">｜</span>
+            <a href="food_details3.html">再看特色粉类 &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="team">岭南味道 · 网页制作小组</p>
+        <p>人工智能学院 · 计算机科学与技术专业</p>
+        <p>组长：徐叶希 · 学号 202525040438 成员：万贻婷 · 学号 202525040432</p>
+        <p>成员：徐誉函 · 学号 202425400107 成员：刘嘉强 · 学号 202523090725</p>
+        <p class="footer-note">设计日期：2026年12月 ｜ <a href="material_sources.html">图片与视频素材来源说明</a></p>
+        <p class="copyright">图片来源网络，侵删</p>
+    </footer>
+    <!-- 预约时间 -->
+    <script>
+        // 预约时间默认当前时间，点击可改选
+        (function () {
+            var now = new Date();
+            var pad = function (n) { return n < 10 ? '0' + n : n; };
+            var value = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()) + 'T' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+
+            document.querySelectorAll('input[type="datetime-local"]').forEach(function (input) {
+                input.value = value;
+                input.min = value;
+            });
+        })();
+    </script>
+    <!-- 页面缓存 -->
+    <script>
+        // 页面加载完成后注册缓存
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+</body>
+</html>

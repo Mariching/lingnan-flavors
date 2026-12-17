@@ -1,0 +1,359 @@
+/* 素材来源页样式 */
+
+.materials-page .subtitle {
+    margin-bottom: 22px;
+}
+
+/* 页内目录 */
+.source-toc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 0 22px;
+    padding: 0;
+    list-style: none;
+}
+
+/* 目录按钮 */
+.source-toc a {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1px solid #dcc7a0;
+    border-radius: 999px;
+    background-color: #fffaf0;
+    color: #7a4a25;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.source-toc a:hover, .source-toc a:focus-visible {
+    border-color: #b8860b;
+    background-color: #fff2d8;
+    color: #8b3a32;
+}
+
+/* 说明区 */
+.source-summary {
+    margin-bottom: 28px;
+    padding: 22px 24px;
+    border: 1px solid #ead9b8;
+    border-left: 5px solid #b8860b;
+    border-radius: 12px;
+    background-color: #fffdf8;
+    box-shadow: 0 4px 14px rgba(58, 44, 32, 0.07);
+}
+
+/* 说明标题 */
+.source-summary h2 {
+    margin: 0 0 10px;
+    color: #8b3a32;
+    font-size: 20px;
+}
+
+.source-summary p {
+    margin: 0 0 10px;
+    color: #514334;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.source-summary p:last-child {
+    margin-bottom: 0;
+}
+
+/* 补充说明 */
+.source-summary .source-note {
+    padding-top: 4px;
+    color: #755b3f;
+    font-size: 14px;
+}
+
+/* 数量统计 */
+.source-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+/* 统计卡片 */
+.source-stats > div {
+    flex: 1 1 150px;
+    padding: 12px 16px;
+    border: 1px solid #e8d7b6;
+    border-radius: 10px;
+    background-color: #fff8e8;
+    text-align: center;
+}
+
+/* 统计数字 */
+.source-stats strong {
+    display: block;
+    margin-bottom: 2px;
+    color: #b3261e;
+    font-size: 26px;
+    line-height: 1.25;
+}
+
+.source-stats span {
+    color: #7c6a55;
+    font-size: 13px;
+}
+
+/* 时间线 */
+.source-timeline {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* 时间节点 */
+.source-timeline li {
+    position: relative;
+    padding: 13px 14px 13px 18px;
+    border: 1px solid #e8d7b6;
+    border-radius: 10px;
+    background-color: #fffaf0;
+}
+
+.source-timeline li::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    bottom: 12px;
+    left: 0;
+    width: 4px;
+    border-radius: 0 4px 4px 0;
+    background-color: #b8860b;
+}
+
+/* 时间节点标题 */
+.source-timeline strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #8b3a32;
+    font-size: 14px;
+}
+
+.source-timeline span {
+    color: #6f5b45;
+    font-size: 12.5px;
+    line-height: 1.7;
+}
+
+/* 小组分工 */
+.source-team {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px dashed #dcc7a0;
+    scroll-margin-top: 84px;
+}
+
+.source-team h3 {
+    margin: 0 0 10px;
+    color: #8b3a32;
+    font-size: 16px;
+}
+
+.team-roles {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* 分工卡片 */
+.team-roles li {
+    padding: 11px 12px;
+    border: 1px solid #e8d7b6;
+    border-radius: 9px;
+    background-color: #fffaf0;
+    color: #6f5b45;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* 成员姓名 */
+.team-roles strong {
+    display: block;
+    margin-bottom: 2px;
+    color: #6b3a26;
+    font-size: 14px;
+}
+
+/* 来源表格区 */
+.source-section {
+    margin-bottom: 30px;
+    scroll-margin-top: 84px;
+}
+
+/* 分区标题 */
+.source-section > h2 {
+    margin: 0 0 6px;
+    color: #b3261e;
+    font-size: 22px;
+}
+
+.source-section .section-desc {
+    margin: 0 0 14px;
+    color: #6f5b45;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.source-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #e3d4b8;
+    border-radius: 12px;
+    background-color: #fffdf8;
+    box-shadow: 0 3px 12px rgba(58, 44, 32, 0.07);
+}
+
+/* 表格通用样式 */
+.source-table {
+    width: 100%;
+    min-width: 780px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    color: #4d3b2c;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* 表头 */
+.source-table th {
+    padding: 10px 12px;
+    background-color: #4a3428;
+    color: #fff;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* 表格内容 */
+.source-table td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #eee3cf;
+    vertical-align: top;
+}
+
+/* 隔行底色 */
+.source-table tbody tr:nth-child(even) {
+    background-color: #fffaf1;
+}
+
+.source-table tbody tr:hover {
+    background-color: #fff3dc;
+}
+
+.source-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.source-table code {
+    color: #743d2e;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 12px;
+    word-break: break-all;
+}
+
+/* 表格链接 */
+.source-table a {
+    color: #0b62c4;
+    text-decoration: none;
+}
+
+.source-table a:hover {
+    text-decoration: underline;
+}
+
+/* 表格列宽 */
+.source-table .col-file {
+    width: 26%;
+}
+
+.source-table .col-pages {
+    width: 18%;
+}
+
+.source-table .col-source {
+    width: 22%;
+}
+
+.source-table .col-author {
+    width: 19%;
+}
+
+.source-table .col-date {
+    width: 15%;
+}
+
+/* 整理人 */
+.source-table .credit-person {
+    display: inline-block;
+    margin-top: 1px;
+    color: #8b5a2b;
+    font-size: 12.5px;
+}
+
+.source-table.photo-table {
+    min-width: 1000px;
+}
+
+.source-table .time-note {
+    display: block;
+    color: #806b55;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* 返回顶部 */
+.source-footer-link {
+    margin: 24px 0 0;
+    text-align: center;
+}
+
+/* 返回顶部链接 */
+.source-footer-link a {
+    color: #8b3a32;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.source-footer-link a:hover {
+    text-decoration: underline;
+}
+
+/* 平板端适配 */
+@media (max-width: 900px) {
+    .source-timeline, .team-roles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 手机端适配 */
+@media (max-width: 600px) {
+    .source-summary {
+        padding: 18px 16px;
+    }
+
+    .source-summary p {
+        font-size: 14px;
+    }
+
+    .source-stats > div {
+        flex-basis: 100%;
+    }
+
+    .source-timeline, .team-roles {
+        grid-template-columns: 1fr;
+    }
+}

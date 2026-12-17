@@ -1,0 +1,64 @@
+[
+  {
+    "name": "home",
+    "ok": true,
+    "path": "C:\\Users\\Administrator\\Desktop\\网页制作大作业改版(4)\\网页制作大作业改版\\images\\ai\\home.png",
+    "bytes": 2537297,
+    "seconds": 33.3,
+    "usage": {
+      "input_tokens": 268,
+      "output_tokens": 6240,
+      "total_tokens": 6508,
+      "input_tokens_details": {
+        "text_tokens": 268,
+        "image_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 6240,
+        "reasoning_tokens": 0
+      }
+    }
+  },
+  {
+    "name": "catalog",
+    "ok": true,
+    "path": "C:\\Users\\Administrator\\Desktop\\网页制作大作业改版(4)\\网页制作大作业改版\\images\\ai\\catalog.png",
+    "bytes": 1914049,
+    "seconds": 39.0,
+    "usage": {
+      "input_tokens": 264,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 264
+      },
+      "output_tokens": 601,
+      "output_tokens_details": {
+        "image_tokens": 601,
+        "text_tokens": 0
+      },
+      "total_tokens": 865
+    }
+  },
+  {
+    "name": "food-map",
+    "ok": true,
+    "path": "C:\\Users\\Administrator\\Desktop\\网页制作大作业改版(4)\\网页制作大作业改版\\images\\ai\\food-map.png",
+    "bytes": 2863807,
+    "seconds": 54.1,
+    "usage": {
+      "input_tokens": 306,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 306
+      },
+      "output_tokens": 1372,
+      "output_tokens_details": {
+        "image_tokens": 1372,
+        "text_tokens": 0
+      },
+      "total_tokens": 1678
+    }
+  }
+]

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>特色粉类_美食详情</title>
+    <link rel="stylesheet" href="../CSS/food-details3.css">
+    <link rel="stylesheet" href="../CSS/site-bg.css">
+</head>
+<body>
+
+    <!-- 顶部大图 -->
+    <div class="hero"></div>
+
+    <!-- 主导航 -->
+    <nav class="navbar" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="contents.html">目录</a></li>
+            <li><a href="food_map.html">美食地图</a></li>
+            <li><a href="Featured_cuisine.html" aria-current="page">特色美食</a></li>
+            <li><a href="Personal Profile.html">团队介绍</a></li>
+            <li><a href="material_sources.html">素材来源</a></li>
+        </ul>
+    </nav>
+
+    <!-- 标题与导语 -->
+    <header class="page-header">
+        <h1 class="page-title">特色粉类</h1>
+
+        <div class="intro">
+            <p>
+                肠粉和沙河粉都用<span class="hl">米浆</span>做，一般现蒸现卖。
+                <span class="hl">肠粉</span>皮薄，里面可以卷肉、虾或蛋，是常见的早餐；
+                <span class="hl">沙河粉</span>比较宽，炒、煮、拌都行；
+                <span class="hl">干炒牛河</span>则很看火候。
+            </p>
+        </div>
+    </header>
+
+    <!-- 肠粉 -->
+    <section class="food-block">
+        <div class="banner-changfen"></div>
+
+        <div class="container">
+            <h1>肠粉</h1>
+
+            <div class="content">
+                <p>
+                    肠粉用米浆蒸成薄皮，再卷起叉烧、鲜虾、牛肉或鸡蛋，蒸熟后淋上豉油。
+                    广州的肠粉店大多是现点现蒸，早餐时段最常见。除了传统馅料，
+                    也有菌菇、黑松露等新搭配，不过最常点的还是鲜虾、牛肉和叉烧。
+                </p>
+
+                <!-- 粉店与预约 -->
+                <div class="tea-spot-row">
+                    <section class="tea-spot" aria-labelledby="changfen-spot-title">
+                        <h2 id="changfen-spot-title">经典肠粉店</h2>
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/cfbg-m.jpg">
+    <img src="../图片/cfbg.jpg" alt="广州肠粉店铺推荐图" loading="lazy"></picture>
+                        <p>银记肠粉店、华辉拉肠都是广州常见的肠粉店，皮薄，酱汁也够味。</p>
+                    </section>
+
+                    <form class="reservation-form">
+                        <h2>肠粉预约</h2>
+                        <div class="reservation-field">
+                            <label for="cf-nickname">昵称</label>
+                            <input id="cf-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="cf-phone">电话</label>
+                            <input id="cf-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="cf-store">预约门店</label>
+                            <select id="cf-store" name="store" required>
+                                <option value="" selected disabled>请选择门店</option>
+                                <option value="银记肠粉店">银记肠粉店</option>
+                                <option value="华辉拉肠">华辉拉肠</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="cf-type">肠粉种类</label>
+                            <select id="cf-type" name="type" required>
+                                <option value="" selected disabled>请选择你要的肠粉种类</option>
+                                <option value="鲜虾肠粉">鲜虾肠粉</option>
+                                <option value="牛肉肠粉">牛肉肠粉</option>
+                                <option value="叉烧肠粉">叉烧肠粉</option>
+                                <option value="斋肠">斋肠</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="cf-time">预约时间</label>
+                            <input id="cf-time" name="time" type="datetime-local" required>
+                        </div>
+                        <button class="reservation-submit" type="submit">提交预约</button>
+                    </form>
+                </div>
+
+                <!-- 常见吃法 -->
+                <section class="dim-sum-box" aria-labelledby="changfen-card-title">
+                    <h2 id="changfen-card-title">经典肠粉</h2>
+                    <div class="dim-sum-grid">
+                        <!-- 鲜虾肠粉 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/鲜虾肠-m.jpg">
+    <img src="../图片/鲜虾肠.jpg" alt="鲜虾肠粉" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>鲜虾肠粉</h3>
+                                <p>粉皮薄，里面包着整只虾。
+                                    蒸好后浇上豉油，虾肉弹牙。</p>
+                            </div>
+                        </article>
+                        <!-- 牛肉肠粉 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/牛肉肠-m.jpg">
+    <img src="../图片/牛肉肠.jpg" alt="牛肉肠粉" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>牛肉肠粉</h3>
+                                <p>牛肉剁碎调味后卷进粉皮里蒸熟。
+                                    配一碗粥就是很常见的早餐。</p>
+                            </div>
+                        </article>
+                        <!-- 叉烧肠粉 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/叉烧肠-m.jpg">
+    <img src="../图片/叉烧肠.jpg" alt="叉烧肠粉" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>叉烧肠粉</h3>
+                                <p>叉烧切碎卷进粉皮，味道偏甜。
+                                    淋上热豉油就能吃。</p>
+                            </div>
+                        </article>
+                        <!-- 斋肠 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/斋肠-m.jpg">
+    <img src="../图片/斋肠.jpg" alt="斋肠" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>斋肠</h3>
+                                <p>不加馅的肠粉，主要吃米香。
+                                    撒芝麻、淋豉油、加葱花就可以。</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- 沙河粉 -->
+    <section class="food-block">
+        <div class="banner-hefen"></div>
+
+        <div class="container">
+            <h1>沙河粉</h1>
+
+            <div class="content">
+                <p>
+                    沙河粉是广州沙河一带常见的粉食，用大米磨浆蒸成薄片后切成条。
+                    可以炒、煮或拌，最常见的是干炒牛河，也有汤河粉。
+                    炒牛河讲究猛火快炒，牛肉要嫩，河粉要干爽不断；汤河粉则更清淡一些。
+                </p>
+
+                <!-- 粉店与预约 -->
+                <div class="tea-spot-row">
+                    <section class="tea-spot" aria-labelledby="hefen-spot-title">
+                        <h2 id="hefen-spot-title">经典沙河粉店</h2>
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/hfbg-m.jpg">
+    <img src="../图片/hfbg.jpg" alt="广州沙河粉店铺推荐图" loading="lazy"></picture>
+                        <p>沙河粉村和老字号大排档的干炒牛河，火候和粉条口感都不错。</p>
+                    </section>
+
+                    <form class="reservation-form">
+                        <h2>沙河粉预约</h2>
+                        <div class="reservation-field">
+                            <label for="hf-nickname">昵称</label>
+                            <input id="hf-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="hf-phone">电话</label>
+                            <input id="hf-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="hf-store">预约门店</label>
+                            <select id="hf-store" name="store" required>
+                                <option value="" selected disabled>请选择门店</option>
+                                <option value="沙河粉村">沙河粉村</option>
+                                <option value="老字号河粉档">老字号河粉档</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="hf-type">沙河粉种类</label>
+                            <select id="hf-type" name="type" required>
+                                <option value="" selected disabled>请选择你要的沙河粉种类</option>
+                                <option value="干炒牛河">干炒牛河</option>
+                                <option value="湿炒河粉">湿炒河粉</option>
+                                <option value="豉椒牛河">豉椒牛河</option>
+                                <option value="牛腩汤河粉">牛腩汤河粉</option>
+                            </select>
+                        </div>
+                        <div class="reservation-field">
+                            <label for="hf-time">预约时间</label>
+                            <input id="hf-time" name="time" type="datetime-local" required>
+                        </div>
+                        <button class="reservation-submit" type="submit">提交预约</button>
+                    </form>
+                </div>
+
+                <!-- 常见吃法 -->
+                <section class="dim-sum-box" aria-labelledby="hefen-card-title">
+                    <h2 id="hefen-card-title">经典沙河粉做法</h2>
+                    <div class="dim-sum-grid">
+                        <!-- 干炒牛河 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/干炒-m.jpg">
+    <img src="../图片/干炒.jpg" alt="干炒牛河" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>干炒牛河</h3>
+                                <p>河粉和牛肉、芽菜、洋葱一起大火快炒，不勾芡。
+                                    粉条干爽，带一点锅气。</p>
+                            </div>
+                        </article>
+                        <!-- 湿炒河粉 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/湿炒-m.jpg">
+    <img src="../图片/湿炒.jpg" alt="湿炒河粉" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>湿炒河粉</h3>
+                                <p>炒好后淋一层薄芡，河粉更滑，酱汁也会挂在粉上。
+                                    </p>
+                            </div>
+                        </article>
+                        <!-- 豉椒牛河 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/豉-m.jpg">
+    <img src="../图片/豉.jpg" alt="豉椒牛河" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>豉椒牛河</h3>
+                                <p>用豆豉和青红椒一起炒，咸香里带一点辣。
+                                    豆豉的味道比较重，喜欢的人会觉得很下饭。</p>
+                            </div>
+                        </article>
+                        <!-- 牛腩汤河粉 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/汤河粉-m.jpg">
+    <img src="../图片/汤河粉.jpg" alt="牛腩汤河粉" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>牛腩汤河粉</h3>
+                                <p>河粉在清汤里烫一下，加上炖软的牛腩。
+                                    汤比较清，牛腩入味。</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- 返回链接 -->
+    <div class="container">
+        <div class="back-link">
+            <a href="Featured_cuisine.html">&larr; 返回特色美食</a>
+            <span class="sep">｜</span>
+            <a href="food_details1.html">再看广式粥品 &rarr;</a>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="team">岭南味道 · 网页制作小组</p>
+        <p>人工智能学院 · 计算机科学与技术专业</p>
+        <p>组长：徐叶希 · 学号 202525040438 成员：万贻婷 · 学号 202525040432</p>
+        <p>成员：徐誉函 · 学号 202425400107 成员：刘嘉强 · 学号 202523090725</p>
+        <p class="footer-note">设计日期：2026年12月 ｜ <a href="material_sources.html">图片与视频素材来源说明</a></p>
+        <p class="copyright">图片来源网络，侵删</p>
+    </footer>
+    <!-- 页面缓存 -->
+    <script>
+        // 页面加载完成后注册缓存
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+</body>
+</html>

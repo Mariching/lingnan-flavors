@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>特色美食 · 岭南味道</title>
+    <link rel="stylesheet" href="../CSS/featured-cuisine.css">
+    <link rel="stylesheet" href="../CSS/site-bg.css">
+</head>
+<body>
+
+    <!-- 顶部横幅 -->
+    <div class="banner"></div>
+
+    <!-- 主导航 -->
+    <nav class="navbar" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="contents.html">目录</a></li>
+            <li><a href="food_map.html">美食地图</a></li>
+            <li><a href="Featured_cuisine.html" aria-current="page">特色美食</a></li>
+            <li><a href="Personal Profile.html">团队介绍</a></li>
+            <li><a href="material_sources.html">素材来源</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主体内容 -->
+    <div class="content">
+        <h1>特色美食</h1>
+
+        <!-- 排行榜 -->
+        <div class="rank-bar">
+            <span class="rank-title">美食排行榜</span>
+            <span class="rank-item">1. 广州早茶</span>
+            <span class="rank-item">2. 沙河粉</span>
+            <span class="rank-item">3. 白切鸡</span>
+            <span class="rank-item">4. 肠粉</span>
+        </div>
+
+        <!-- 特色粥粉 -->
+        <section class="food-box" id="zhoufen">
+            <div class="box-main">
+                <div class="box-head">
+                    <h2>特色粥粉</h2>
+                    <span class="tag">生滚粥 · 沙河粉 · 布拉肠</span>
+                </div>
+
+                <!-- 粥粉轮播 -->
+                <div class="carousel" data-carousel>
+                    <div class="slides">
+                        <figure class="slide is-active">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/food4-m.jpg">
+    <img src="../图片/food4.jpg" alt="沙河粉"></picture>
+                            <figcaption>沙河粉 · 米浆蒸好切条，口感爽滑</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/food6.jpg" alt="肠粉">
+                            <figcaption>布拉肠粉 · 米浆现蒸，皮薄</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/斋肠-m.jpg">
+    <img src="../图片/斋肠.jpg" alt="鸡蛋肠"></picture>
+                            <figcaption>鸡蛋肠 · 蛋液和米浆一起蒸，颜色更黄</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/皮-m.jpg">
+    <img src="../图片/皮.jpg" alt="皮蛋瘦肉粥"></picture>
+                            <figcaption>皮蛋瘦肉粥 · 皮蛋切块，瘦肉现煮</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/粥-海鲜粥-m.jpg">
+    <img src="../图片/粥-海鲜粥.jpg" alt="海鲜粥"></picture>
+                            <figcaption>海鲜粥 · 虾仁和米一起滚，鲜味更足</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/艇仔粥-m.jpg">
+    <img src="../图片/艇仔粥.jpg" alt="艇仔粥"></picture>
+                            <figcaption>艇仔粥 · 鱼片、花生、油条一起下粥</figcaption>
+                        </figure>
+                    </div>
+                    <button class="car-btn prev" type="button" aria-label="上一张">‹</button>
+                    <button class="car-btn next" type="button" aria-label="下一张">›</button>
+                    <div class="dots"></div>
+                </div>
+
+            </div>
+
+            <!-- 粥粉点单表 -->
+            <aside class="box-side">
+                <div class="table-card">
+                    <h3>粥粉点单参考</h3>
+                    <p class="hint">价格只作参考，以门店为准</p>
+                    <table class="price">
+                        <thead>
+                            <tr>
+                                <th>品名</th>
+                                <th>特色</th>
+                                <th>参考价</th>
+                                <th>推荐</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>及第粥</td>
+                                <td>猪杂生滚</td>
+                                <td>¥15</td>
+                                <td class="rate">★★★★☆</td>
+                            </tr>
+                            <tr>
+                                <td>艇仔粥</td>
+                                <td>鱼片花生</td>
+                                <td>¥12</td>
+                                <td class="rate">★★★★★</td>
+                            </tr>
+                            <tr>
+                                <td>干炒牛河</td>
+                                <td>镬气十足</td>
+                                <td>¥22</td>
+                                <td class="rate">★★★★★</td>
+                            </tr>
+                            <tr>
+                                <td>布拉肠粉</td>
+                                <td>米浆现拉</td>
+                                <td>¥10</td>
+                                <td class="rate">★★★★☆</td>
+                            </tr>
+                            <tr>
+                                <td>湿炒河粉</td>
+                                <td>牛肉嫩滑</td>
+                                <td>¥26</td>
+                                <td class="rate">★★★★☆</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- 详情按钮 -->
+                <div class="box-links">
+                    <a href="food_details1.html">查看粥品详情 →</a>
+                    <a href="food_details3.html">查看粉类详情 →</a>
+                </div>
+            </aside>
+        </section>
+
+        <!-- 烧腊 -->
+        <section class="food-box" id="shaola">
+            <div class="box-main">
+                <div class="box-head">
+                    <h2>烧腊</h2>
+                    <span class="tag">烧鹅 · 叉烧 · 烧鸭 · 白切鸡</span>
+                </div>
+                <!-- 烧腊轮播 -->
+                <div class="carousel" data-carousel>
+                    <div class="slides">
+                        <figure class="slide is-active">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧鹅-m.jpg">
+    <img src="../图片/烧鹅.jpg" alt="烧鹅" loading="lazy"></picture>
+                            <figcaption>烧鹅 · 皮脆，配酸梅酱</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/叉烧.jpg" alt="叉烧" loading="lazy">
+                            <figcaption>叉烧 · 甜香软嫩，配蜜汁</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧鸭-m.jpg">
+    <img src="../图片/烧鸭.jpg" alt="烧鸭" loading="lazy"></picture>
+                            <figcaption>烧鸭 · 皮脆，配酸梅酱</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/白切鸡.jpg" alt="白切鸡" loading="lazy">
+                            <figcaption>白切鸡 · 皮爽肉滑，蘸姜葱蓉</figcaption>
+                        </figure>
+                    </div>
+                    <button class="car-btn prev" type="button" aria-label="上一张">‹</button>
+                    <button class="car-btn next" type="button" aria-label="下一张">›</button>
+                    <div class="dots"></div>
+                </div>
+
+            </div>
+            <!-- 烧腊门店表 -->
+            <aside class="box-side">
+                <div class="table-card">
+                    <h3>烧腊门店推荐</h3>
+                    <p class="hint">几家老店和茶楼，按自己口味挑</p>
+                    <table class="price">
+                        <thead>
+                            <tr>
+                                <th>门店</th>
+                                <th>招牌</th>
+                                <th>推荐</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>永兴烧腊</td><td>烧鹅 · 叉烧</td><td class="rate">★★★★★</td></tr>
+                            <tr><td>陈仔烧腊</td><td>烧鹅 · 叉烧饭</td><td class="rate">★★★★☆</td></tr>
+                            <tr><td>炳胜品味</td><td>脆皮叉烧 · 烧鹅</td><td class="rate">★★★★★</td></tr>
+                            <tr><td>广州酒家</td><td>明炉烧鹅</td><td class="rate">★★★★☆</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="hint hint-tail">推荐只作参考，营业时间以门店为准</p>
+                </div>
+                <!-- 详情按钮 -->
+                <div class="box-links">
+                    <a href="food_details2.html">查看烧腊详情 →</a>
+                </div>
+            </aside>
+        </section>
+
+        <!-- 广州早茶 -->
+        <section class="food-box" id="zaocha">
+            <div class="box-main">
+                <div class="box-head">
+                    <h2>广州早茶</h2>
+                    <span class="tag">虾饺 · 糖沙翁 · 凤爪 · 红米肠</span>
+                </div>
+
+                <!-- 早茶轮播 -->
+                <div class="carousel" data-carousel>
+                    <div class="slides">
+                        <figure class="slide is-active">
+                            <img src="../图片/food2.jpg" alt="广州早茶点心" loading="lazy">
+                            <figcaption>一盅两件 · 虾饺、烧卖、凤爪摆一桌</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/凤爪1-m.jpg">
+    <img src="../图片/凤爪1.jpg" alt="凤爪" loading="lazy"></picture>
+                            <figcaption>百合酱蒸凤爪 · 蒸得软烂，酱香里带点甜</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/糖沙翁1.jpg" alt="糖沙翁" loading="lazy">
+                            <figcaption>糖沙翁 · 外面裹糖，里面松软</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/红米肠1-m.jpg">
+    <img src="../图片/红米肠1.jpg" alt="红米肠" loading="lazy"></picture>
+                            <figcaption>红米肠 · 红米皮卷虾仁和脆网皮</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/虾饺1-m.jpg">
+    <img src="../图片/虾饺1.jpg" alt="虾饺" loading="lazy"></picture>
+                            <figcaption>虾饺 · 澄皮薄，里面包整只虾</figcaption>
+                        </figure>
+                    </div>
+                    <button class="car-btn prev" type="button" aria-label="上一张">‹</button>
+                    <button class="car-btn next" type="button" aria-label="下一张">›</button>
+                    <div class="dots"></div>
+                </div>
+
+            </div>
+
+            <!-- 早茶点单表 -->
+            <aside class="box-side">
+                <div class="table-card">
+                    <h3>早茶点单参考</h3>
+                    <p class="hint">价格只作参考，以门店为准</p>
+                    <table class="price">
+                        <thead>
+                            <tr>
+                                <th>品名</th>
+                                <th>特色</th>
+                                <th>参考价</th>
+                                <th>推荐</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>虾饺</td><td>皮薄虾弹</td><td>¥28</td><td class="rate">★★★★★</td></tr>
+                            <tr><td>烧卖</td><td>鲜肉多汁</td><td>¥24</td><td class="rate">★★★★☆</td></tr>
+                            <tr><td>凤爪</td><td>软糯脱骨</td><td>¥26</td><td class="rate">★★★★★</td></tr>
+                            <tr><td>红米肠</td><td>外酥里嫩</td><td>¥30</td><td class="rate">★★★★★</td></tr>
+                            <tr><td>糖沙翁</td><td>外酥内软</td><td>¥18</td><td class="rate">★★★★☆</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- 详情按钮 -->
+                <div class="box-links">
+                    <a href="food_details.html">查看早茶详情 →</a>
+                </div>
+            </aside>
+        </section>
+
+        <!-- 广府甜点 -->
+        <section class="food-box" id="guandian">
+            <div class="box-main">
+                <div class="box-head">
+                    <h2>广府甜点</h2>
+                    <span class="tag">双皮奶 · 姜撞奶 · 陈皮绿豆沙 · 芝麻糊</span>
+                </div>
+
+                <!-- 甜点轮播 -->
+                <div class="carousel" data-carousel>
+                    <div class="slides">
+                        <figure class="slide is-active">
+                            <img src="../图片/双皮奶.webp" alt="双皮奶" loading="lazy">
+                            <figcaption>双皮奶 · 奶香重，口感滑</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/姜撞奶.jpg" alt="姜撞奶" loading="lazy">
+                            <figcaption>姜撞奶 · 姜味明显，口感像嫩豆腐</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/绿豆沙-m.jpg">
+    <img src="../图片/绿豆沙.jpg" alt="陈皮绿豆沙" loading="lazy"></picture>
+                            <figcaption>陈皮绿豆沙 · 绿豆煮到起沙，带一点陈皮香</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/芝麻糊-m.jpg">
+    <img src="../图片/芝麻糊.jpg" alt="芝麻糊" loading="lazy"></picture>
+                            <figcaption>芝麻糊 · 芝麻味浓，口感细滑</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/马蹄糕.jpg" alt="马蹄糕" loading="lazy">
+                            <figcaption>马蹄糕 · 里面有马蹄粒，口感弹</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/龟苓膏.jpg" alt="龟苓膏" loading="lazy">
+                            <figcaption>龟苓膏 · 带点苦味，一般加蜂蜜或炼奶</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/核桃酥-m.jpg">
+    <img src="../图片/核桃酥.jpg" alt="核桃酥" loading="lazy"></picture>
+                            <figcaption>核桃酥 · 酥脆，核桃味明显</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="../图片/鸡仔饼.jpg" alt="鸡仔饼" loading="lazy">
+                            <figcaption>鸡仔饼 · 咸中带甜，南乳味比较重</figcaption>
+                        </figure>
+                    </div>
+                    <button class="car-btn prev" type="button" aria-label="上一张">‹</button>
+                    <button class="car-btn next" type="button" aria-label="下一张">›</button>
+                    <div class="dots"></div>
+                </div>
+
+            </div>
+
+            <!-- 甜点点单表 -->
+            <aside class="box-side">
+                <div class="table-card">
+                    <h3>甜点点单参考</h3>
+                    <p class="hint">价格只作参考，以门店为准</p>
+                    <table class="price">
+                        <thead>
+                            <tr>
+                                <th>品名</th>
+                                <th>特色</th>
+                                <th>参考价</th>
+                                <th>推荐</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>双皮奶</td><td>奶香滑嫩</td><td>¥18</td><td class="rate">★★★★★</td></tr>
+                            <tr><td>姜撞奶</td><td>姜味明显</td><td>¥18</td><td class="rate">★★★★☆</td></tr>
+                            <tr><td>陈皮绿豆沙</td><td>绿豆起沙</td><td>¥14</td><td class="rate">★★★★★</td></tr>
+                            <tr><td>芝麻糊</td><td>芝麻味浓</td><td>¥14</td><td class="rate">★★★★☆</td></tr>
+                            <tr><td>龟苓膏</td><td>带点苦味</td><td>¥15</td><td class="rate">★★★★☆</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- 详情按钮 -->
+                <div class="box-links">
+                    <a href="food_details4.html">查看甜点详情 →</a>
+                </div>
+            </aside>
+        </section>
+
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="team">岭南味道 · 网页制作小组</p>
+        <p>人工智能学院 · 计算机科学与技术专业</p>
+        <p>组长：徐叶希 · 学号 202525040438 成员：万贻婷 · 学号 202525040432</p>
+        <p>成员：徐誉函 · 学号 202425400107 成员：刘嘉强 · 学号 202523090725</p>
+        <p class="footer-note">设计日期：2026年12月 ｜ <a href="material_sources.html">图片与视频素材来源说明</a></p>
+        <p class="copyright">图片来源网络，侵删</p>
+    </footer>
+
+    <script>
+        // 图片轮播
+        document.querySelectorAll('[data-carousel]').forEach(function (root) {
+            // 收集这一组的图片
+            var slides = Array.prototype.slice.call(root.querySelectorAll('.slide'));
+            var dotsBox = root.querySelector('.dots');
+            var index = 0;
+            var timer = null;
+
+            if (slides.length < 2) {
+                root.classList.add('is-single');
+                return;
+            }
+
+            // 生成分页圆点
+            slides.forEach(function (slide, i) {
+                var dot = document.createElement('button');
+                dot.type = 'button';
+                dot.className = 'dot' + (i === 0 ? ' is-active' : '');
+                dot.setAttribute('aria-label', '第 ' + (i + 1) + ' 张');
+                dot.addEventListener('click', function () { go(i); restart(); });
+                dotsBox.appendChild(dot);
+            });
+
+            var dots = Array.prototype.slice.call(dotsBox.children);
+
+            // 切换到第 n 张
+            function go(n) {
+                index = (n + slides.length) % slides.length;
+                slides.forEach(function (slide, i) {
+                    slide.classList.toggle('is-active', i === index);
+                });
+                dots.forEach(function (dot, i) {
+                    dot.classList.toggle('is-active', i === index);
+                });
+            }
+
+            // 左右箭头
+            root.querySelector('.prev').addEventListener('click', function () { go(index - 1); restart(); });
+            root.querySelector('.next').addEventListener('click', function () { go(index + 1); restart(); });
+
+            // 点击图片也能切换
+            root.querySelector('.slides').addEventListener('click', function (e) {
+                if (e.target.closest('.car-btn, .dot')) { return; }
+                go(index + 1);
+                restart();
+            });
+
+            // 自动切换
+            function start() { timer = setInterval(function () { go(index + 1); }, 4500); }
+            // 重新计时
+            function restart() { clearInterval(timer); start(); }
+
+            // 鼠标移入暂停，移出继续
+            root.addEventListener('mouseenter', function () { clearInterval(timer); });
+            root.addEventListener('mouseleave', start);
+
+            start();
+        });
+
+    </script>
+    <!-- 页面缓存 -->
+    <script>
+        // 页面加载完成后注册缓存
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+</body>
+</html>

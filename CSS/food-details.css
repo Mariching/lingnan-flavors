@@ -1,0 +1,370 @@
+/* 广州早茶页样式 */
+
+body {
+    font-family: "思源宋体", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #3a2c20;
+    background: #fffdf8;
+}
+
+/* 页面容器 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #b8860b;
+    letter-spacing: 0.08em;
+}
+
+.container > h1 {
+    margin-bottom: 0;
+}
+
+/* 顶部横幅 */
+.banner {
+    width: 100%;
+    height: clamp(220px, 31vw, 460px);
+    background-image: url('../图片/food2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* 正文 */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+}
+
+/* 正文图片 */
+.content img {
+    width: 80%;
+    border-radius: 10px;
+}
+
+.content p {
+    max-width: 800px;
+    margin: 20px 0 0;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.9;
+}
+
+.content > p {
+    width: min(1100px, 100%);
+    max-width: none;
+    box-sizing: border-box;
+    margin: 5mm 0 3mm;
+    padding: 18px 22px;
+    border: 1px solid #ead9b8;
+    border-left: 5px solid #b8860b;
+    border-radius: 8px;
+    background: linear-gradient(110deg, #fffaf0, #fffdf8);
+    color: #514334;
+    box-shadow: 0 4px 14px rgba(58, 44, 32, 0.06);
+}
+
+/* 重点文字 */
+.content p strong {
+    color: #8b3a32;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #d6ad4f;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+.content p strong.shop-caution {
+    color: #80653f;
+    text-decoration-color: #d5c7aa;
+}
+
+/* 早茶视频 */
+.intro-video {
+    display: block;
+    width: min(1100px, 100%);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 3mm;
+    background: #000;
+}
+
+/* 茶楼与预约 */
+.tea-spot-row {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    width: min(1100px, 100%);
+    margin-top: 28px;
+}
+
+.tea-shop-box {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    margin-top: 0;
+}
+
+/* 预约表单 */
+.reservation-form {
+    flex: 0 0 290px;
+    box-sizing: border-box;
+    margin-top: 0;
+    padding: 22px;
+    border: 1px solid #d8c8ad;
+    border-radius: 8px;
+    background: #fffaf1;
+    box-shadow: 0 4px 14px rgba(58, 44, 32, 0.08);
+}
+
+/* 表单标题 */
+.reservation-form h2 {
+    margin: 0 0 18px;
+    color: #8b3a32;
+    font-size: 22px;
+}
+
+/* 表单字段 */
+.reservation-field {
+    margin-bottom: 16px;
+}
+
+/* 字段标签 */
+.reservation-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #3a2c20;
+    font-size: 15px;
+}
+
+/* 表单控件 */
+.reservation-field input, .reservation-field select {
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    border: 1px solid #c8b99e;
+    border-radius: 4px;
+    background: #fff;
+    color: #3a2c20;
+    font: inherit;
+}
+
+.reservation-field input:focus, .reservation-field select:focus {
+    outline: 2px solid #b8860b;
+    outline-offset: 2px;
+}
+
+/* 提交按钮 */
+.reservation-submit {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 4px;
+    background: #8b3a32;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.reservation-submit:hover {
+    background: #702d27;
+}
+
+/* 点心与茶楼卡片 */
+.dim-sum-box {
+    width: min(1100px, 100%);
+    box-sizing: border-box;
+    margin-top: 28px;
+    padding: 20px;
+    border: 1px solid #c8b99e;
+    border-radius: 14px;
+    background: #fdfaf3;
+}
+
+.dim-sum-box.tea-shop-box {
+    margin-top: 0;
+}
+
+/* 区块标题 */
+.dim-sum-box h2 {
+    margin: 0 0 18px;
+    color: #b8860b;
+}
+
+/* 卡片列表 */
+.dim-sum-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.dim-sum-card {
+    flex: 1 1 220px;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #c8b99e;
+    border-radius: 12px;
+    background: #fffdf8;
+}
+
+/* 卡片图片 */
+.dim-sum-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* 卡片文字 */
+.dim-sum-card-copy {
+    padding: 14px 16px 18px;
+}
+
+.dim-sum-card h3 {
+    margin: 0 0 8px;
+    color: #b8860b;
+}
+
+.dim-sum-card p {
+    margin: 0;
+    color: #3a2c20;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* 手机端适配 */
+@media (max-width: 760px) {
+    .tea-spot-row {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .tea-shop-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .reservation-form {
+        flex-basis: auto;
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .dim-sum-box {
+        padding: 16px;
+    }
+
+    .content > p {
+        padding: 15px 16px;
+    }
+
+    .dim-sum-card {
+        flex-basis: 100%;
+    }
+}
+
+/* 返回链接 */
+.back-link {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.back-link a {
+    color: #b8860b;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* 导航栏 */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+/* 导航列表 */
+.navbar ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    margin: 0 12px;
+}
+
+/* 导航链接 */
+.navbar a {
+    display: inline-block;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover, .navbar a:focus-visible {
+    background-color: #555;
+}
+
+/* 页脚 */
+.footer {
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 24px 16px;
+    box-sizing: border-box;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* 小组名 */
+.footer .team {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.footer .copyright {
+    margin-top: 8px;
+    color: #bbb;
+    font-size: 13px;
+}
+
+/* 小屏适配 */
+@media (max-width: 600px) {
+    .navbar li {
+        margin: 0 4px;
+    }
+
+    .navbar a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>烧腊_美食详情</title>
+    <link rel="stylesheet" href="../CSS/food-details2.css">
+    <link rel="stylesheet" href="../CSS/site-bg.css">
+</head>
+<body>
+    <!-- 顶部横幅 -->
+    <div class="banner"></div>
+    <!-- 主导航 -->
+    <nav class="navbar" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="contents.html">目录</a></li>
+            <li><a href="food_map.html">美食地图</a></li>
+            <li><a href="Featured_cuisine.html" aria-current="page">特色美食</a></li>
+            <li><a href="Personal Profile.html">团队介绍</a></li>
+            <li><a href="material_sources.html">素材来源</a></li>
+        </ul>
+    </nav>
+
+    <!-- 烧腊详情 -->
+    <div class="container">
+        <p class="page-kicker">GUANGZHOU · ROAST MEATS</p>
+        <h1>烧腊</h1>
+        <p class="page-subtitle">烧鹅、烧鸭、叉烧和脆皮烧肉</p>
+
+        <div class="content">
+            <p class="shaola-intro">
+                <strong>广式烧腊</strong>，也叫<strong>烧味</strong>，常见的有烧鹅、烧鸭、叉烧和脆皮烧肉。
+                做法以炉烤为主，有些还会刷麦芽糖皮水，所以烧出来皮色红亮。
+                老广买烧腊常说<strong>“斩料”</strong>，带回家配饭，或者加菜时斩一份烧鹅、叉烧。
+                烧鹅一般配酸梅酱，叉烧偏甜，脆皮烧肉咸香酥脆。
+            </p>
+
+            <!-- 纪录片与预约 -->
+            <div class="tea-spot-row">
+                <section class="tea-spot" aria-labelledby="tea-spot-title">
+                    <h2 id="tea-spot-title">经典烧腊店</h2>
+                    <p class="section-sub">看一段广式烧腊的纪录片</p>
+                    <!-- 烧腊纪录片 -->
+                    <div class="video-frame">
+                        <iframe loading="lazy" src="https://player.bilibili.com/player.html?bvid=BV16s41167L8&amp;page=1&amp;high_quality=1&amp;danmaku=0&amp;autoplay=0"
+                                title="B站纪录片：广式烧腊 · 美食寻根"
+                                allow="fullscreen; autoplay; encrypted-media; picture-in-picture"
+                                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                    <div class="video-meta">
+                        <p class="video-caption">纪录片《广式烧腊 · 美食寻根》</p>
+                        <a class="video-source" href="https://www.bilibili.com/video/BV16s41167L8/" target="_blank" rel="noopener noreferrer">去哔哩哔哩看原片 ↗</a>
+                    </div>
+                </section>
+
+                <!-- 预约表单 -->
+                <form class="reservation-form">
+                    <h2>烧腊预约</h2>
+                    <div class="reservation-field">
+                        <label for="reservation-nickname">昵称</label>
+                        <input id="reservation-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                    </div>
+                    <div class="reservation-field">
+                        <label for="reservation-phone">电话</label>
+                        <input id="reservation-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                    </div>
+                    <div class="reservation-field">
+                        <label for="reservation-store">预约门店</label>
+                        <select id="reservation-store" name="store" required>
+                            <option value="" selected disabled>请选择门店</option>
+                            <option value="永兴烧腊">永兴烧腊</option>
+                            <option value="陈仔烧腊">陈仔烧腊</option>
+                        </select>
+                    </div>
+                    <div class="reservation-field">
+                        <label for="reservation-kind">烧腊种类</label>
+                        <select id="reservation-kind" name="kind" required>
+                            <option value="" selected disabled>请选择你要的烧腊种类</option>
+                            <option value="烧鹅">烧鹅</option>
+                            <option value="叉烧">叉烧</option>
+                            <option value="烧鸭">烧鸭</option>
+                            <option value="白切鸡">白切鸡</option>
+                        </select>
+                    </div>
+                    <div class="reservation-field">
+                        <label for="reservation-time">预约时间</label>
+                        <input id="reservation-time" name="time" type="datetime-local" required>
+                    </div>
+                    <button class="reservation-submit" type="submit">提交预约</button>
+                </form>
+            </div>
+
+            <!-- 经典烧腊 -->
+            <section class="dim-sum-box" aria-labelledby="dim-sum-title">
+                <h2 id="dim-sum-title">经典烧腊</h2>
+                <p class="dim-sum-title-sub">烧鹅、叉烧、烧鸭、白切鸡</p>
+                <div class="dim-sum-grid">
+                    <!-- 烧鹅 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧鹅-m.jpg">
+    <img src="../图片/烧鹅.jpg" alt="烧鹅" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>烧鹅</h3>
+                            <p>广式烧鹅多用黑棕鹅，吊炉烤，皮脆。
+                                肉汁多，配酸梅酱吃还能解腻。</p>
+                        </div>
+                    </article>
+                    <!-- 叉烧 -->
+                    <article class="dim-sum-card">
+                        <img src="../图片/叉烧.jpg" alt="叉烧" loading="lazy">
+                        <div class="dim-sum-card-copy">
+                            <h3>叉烧</h3>
+                            <p>蜜汁叉烧一般用梅肉，烤好后外层红亮。
+                                味道偏甜，肉质软嫩，肥瘦相间。
+                                配饭或粉面都合适。</p>
+                        </div>
+                    </article>
+                    <!-- 烧鸭 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧鸭-m.jpg">
+    <img src="../图片/烧鸭.jpg" alt="烧鸭" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>烧鸭</h3>
+                            <p>烧鸭和烧鹅做法接近，价格一般低一些。皮脆，
+                                肉紧实，通常配酸梅酱。
+                                </p>
+                        </div>
+                    </article>
+                    <!-- 白切鸡 -->
+                    <article class="dim-sum-card">
+                        <img src="../图片/白切鸡.jpg" alt="白切鸡" loading="lazy">
+                        <div class="dim-sum-card-copy">
+                            <h3>白切鸡</h3>
+                            <p>白切鸡用清水浸熟，鸡皮滑，肉嫩。
+                                一般蘸姜葱蓉或沙姜酱吃。
+                                </p>
+                        </div>
+                    </article>
+                </div>
+
+            </section>
+
+            <!-- 烧鹅四步工艺 -->
+            <section class="dim-sum-box roast-craft" aria-labelledby="craft-title">
+                <h2 id="craft-title">一只烧鹅的出炉之路</h2>
+                <p class="dim-sum-title-sub">选料、上皮、风干、入炉四步</p>
+                <ol class="craft-steps">
+                    <li>
+                        <span class="craft-no">01</span>
+                        <h3>选料</h3>
+                        <p>烧鹅首选黑棕鹅，叉烧取梅头肉，烧肉用带皮五花，烧鸭则选肉质紧实的米鸭。原料肥瘦合适，烧出来不会太腻。</p>
+                    </li>
+                    <li>
+                        <span class="craft-no">02</span>
+                        <h3>上皮水</h3>
+                        <p>麦芽糖、白醋与玫瑰露酒调成皮水，均匀淋遍鹅身。糖让皮上色，醋让皮收紧，烤出来才会红亮。</p>
+                    </li>
+                    <li>
+                        <span class="craft-no">03</span>
+                        <h3>风干</h3>
+                        <p>上皮后挂起来晾干。表皮摸起来不粘手，烤出来才会脆。</p>
+                    </li>
+                    <li>
+                        <span class="craft-no">04</span>
+                        <h3>入炉</h3>
+                        <p>用挂炉或明炉烤，出炉后挂起来。斩开时皮是脆的，里面还有肉汁。</p>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- 更多烧味 -->
+            <section class="dim-sum-box roast-more" aria-labelledby="more-roast-title">
+                <h2 id="more-roast-title">斩料台上的更多选择</h2>
+                <p class="dim-sum-title-sub">脆皮烧肉、烧排骨、豉油鸡等更多选择</p>
+                <div class="dim-sum-grid dim-sum-grid--more">
+                    <!-- 脆皮烧肉 -->
+                    <article class="dim-sum-card">
+                        <img src="../图片/烧腊-脆皮烧肉.jpg" alt="广式脆皮烧肉" loading="lazy">
+                        <div class="dim-sum-card-copy">
+                            <h3>脆皮烧肉</h3>
+                            <p>带皮五花肉先腌后烤，外层是金黄起泡的脆皮，里面肥瘦相间。</p>
+                        </div>
+                    </article>
+                    <!-- 蜜汁烧排骨 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧腊-蜜汁烧排骨-m.jpg">
+    <img src="../图片/烧腊-蜜汁烧排骨.jpg" alt="蜜汁烧排骨" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>蜜汁烧排骨</h3>
+                            <p>排骨选腩排，刷蜜汁烤到表面焦黄。吃起来带甜味，边上有点焦。</p>
+                        </div>
+                    </article>
+                    <!-- 豉油鸡 -->
+                    <article class="dim-sum-card">
+                        <img src="../图片/烧腊-豉油鸡.jpg" alt="广式豉油鸡" loading="lazy">
+                        <div class="dim-sum-card-copy">
+                            <h3>豉油鸡</h3>
+                            <p>整鸡在豉油、冰糖和香料里慢火浸熟，鸡皮红亮、鸡肉滑嫩。咸甜豉香，冷吃热吃都合适。</p>
+                        </div>
+                    </article>
+                    <!-- 红烧乳鸽 -->
+                    <article class="dim-sum-card">
+                        <img src="../图片/烧腊-红烧乳鸽.jpg" alt="红烧乳鸽" loading="lazy">
+                        <div class="dim-sum-card-copy">
+                            <h3>红烧乳鸽</h3>
+                            <p>乳鸽先卤再炸，皮脆肉嫩，趁热吃最香。</p>
+                        </div>
+                    </article>
+                    <!-- 烧鸡 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧腊-烧鸡-m.jpg">
+    <img src="../图片/烧腊-烧鸡.jpg" alt="广式烧鸡" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>烧鸡</h3>
+                            <p>整鸡上皮风干后再吊烧，皮脆，肉里带一点甜味。可以斩件配沙姜酱，也可以手撕。</p>
+                        </div>
+                    </article>
+                    <!-- 烧鹅腿 -->
+                    <article class="dim-sum-card">
+                        <img src="../图片/烧腊-烧鹅腿.jpg" alt="烧鹅腿" loading="lazy">
+                        <div class="dim-sum-card-copy">
+                            <h3>烧鹅腿</h3>
+                            <p>烧鹅腿肉厚，皮也脆。可以让师傅斩件，配酸梅酱吃。</p>
+                        </div>
+                    </article>
+                    <!-- 烧味双拼 -->
+                    <article class="dim-sum-card">
+                        <img src="../图片/烧腊1.jpg" alt="烧味双拼" loading="lazy">
+                        <div class="dim-sum-card-copy">
+                            <h3>烧味双拼</h3>
+                            <p>烧肉配叉烧，一脆一甜；也可以按喜好换成烧鹅拼叉烧、烧鸭拼叉烧，一份饭吃到两种味。</p>
+                        </div>
+                    </article>
+                    <!-- 烧味拼盘 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧腊-烧腊拼盘-m.jpg">
+    <img src="../图片/烧腊-烧腊拼盘.jpg" alt="烧味拼盘" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>烧味拼盘</h3>
+                            <p>烧鹅、叉烧、烧肉等各取几件，配酸梅酱与蜜汁。适合两三个人分享，也最适合“每样都想试一点”的人。</p>
+                        </div>
+                    </article>
+                    <!-- 叉烧饭 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧腊-叉烧饭-m.jpg">
+    <img src="../图片/烧腊-叉烧饭.jpg" alt="蜜汁叉烧饭" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>叉烧饭</h3>
+                            <p>叉烧铺在热饭上，加一只煎蛋和青菜。戳破蛋黄拌饭很常见。</p>
+                        </div>
+                    </article>
+                    <!-- 烧鹅濑粉 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧腊-烧鹅濑粉-m.jpg">
+    <img src="../图片/烧腊-烧鹅濑粉.jpg" alt="烧鹅濑粉" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>烧鹅濑粉</h3>
+                            <p>濑粉放在清汤里，加上烧鹅。汤里会有烧鹅的油香。</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 斩料小贴士 -->
+            <aside class="roast-tips" aria-labelledby="roast-tips-title">
+                <h2 id="roast-tips-title">斩料小贴士</h2>
+                <ul class="roast-tip-list">
+                    <li><strong>怎么点：</strong>烧鹅、烧鸭可点上庄或下庄——上庄肉瘦、下庄油香；叉烧选“半肥瘦”，烧肉认准“烧腩仔”。</li>
+                    <li><strong>配什么酱：</strong>烧鹅、烧鸭配酸梅酱；白切鸡配姜葱蓉或沙姜油；叉烧配蜜汁；脆皮烧肉点黄芥末或白糖。</li>
+                    <li><strong>买回来怎么吃：</strong>烧味与酱汁分开打包，回家用烤箱或空气炸锅 160℃ 复热 5—8 分钟，脆皮回酥、肉汁不干。</li>
+                </ul>
+            </aside>
+        </div>
+
+        <!-- 返回链接 -->
+        <div class="back-link">
+            <a href="Featured_cuisine.html">&larr; 返回特色美食</a>
+        </div>
+    </div>
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="team">岭南味道 · 网页制作小组</p>
+        <p>人工智能学院 · 计算机科学与技术专业</p>
+        <p>组长：徐叶希 · 学号 202525040438 成员：万贻婷 · 学号 202525040432</p>
+        <p>成员：徐誉函 · 学号 202425400107 成员：刘嘉强 · 学号 202523090725</p>
+        <p class="footer-note">设计日期：2026年12月 ｜ <a href="material_sources.html">图片与视频素材来源说明</a></p>
+        <p class="copyright">图片来源网络，侵删</p>
+    </footer>
+    <!-- 预约时间 -->
+    <script>
+        // 预约时间默认当前时间，点击可改选
+        (function () {
+            var now = new Date();
+            var pad = function (n) { return n < 10 ? '0' + n : n; };
+            var value = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()) + 'T' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+
+            document.querySelectorAll('input[type="datetime-local"]').forEach(function (input) {
+                input.value = value;
+                input.min = value;
+            });
+        })();
+    </script>
+    <!-- 页面缓存 -->
+    <script>
+        // 页面加载完成后注册缓存
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+</body>
+</html>

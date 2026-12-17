@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>团队介绍 · 岭南味道</title>
+    <link rel="stylesheet" href="../CSS/personal-profile.css">
+    <link rel="stylesheet" href="../CSS/site-bg.css">
+</head>
+<body>
+    <!-- 顶部横幅 -->
+    <div class="banner"></div>
+    <!-- 主导航 -->
+    <nav class="navbar" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="contents.html">目录</a></li>
+            <li><a href="food_map.html">美食地图</a></li>
+            <li><a href="Featured_cuisine.html">特色美食</a></li>
+            <li><a href="Personal Profile.html" aria-current="page">团队介绍</a></li>
+            <li><a href="material_sources.html">素材来源</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主体内容 -->
+    <div class="container">
+        <!-- 团队信息 -->
+        <div class="left-section">
+            <!-- 信息卡 -->
+            <div class="table">
+                <h2>团队信息</h2>
+                <div class="info">
+                    <p>学院：人工智能学院</p>
+                    <p>专业：计算机科学与技术专业</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 成员分工 -->
+        <div class="right-section">
+            <h2>小组成员</h2>
+            <ul>
+                <li>组长：徐叶希 · 202525040438 · 特色粥粉</li>
+                <li>成员：徐誉函 · 202425400107 · 网站大体框架</li>
+                <li>成员：万贻婷 · 202525040432 · 广州早茶；广府甜点</li>
+                <li>成员：刘嘉强 · 202523090725 · 特色烧腊 · 首页、目录以及全站优化</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="team">岭南味道 · 网页制作小组</p>
+        <p>人工智能学院 · 计算机科学与技术专业</p>
+        <p>组长：徐叶希 · 学号 202525040438 成员：万贻婷 · 学号 202525040432</p>
+        <p>成员：徐誉函 · 学号 202425400107 成员：刘嘉强 · 学号 202523090725</p>
+        <p class="footer-note">设计日期：2026年12月 ｜ <a href="material_sources.html">图片与视频素材来源说明</a></p>
+        <p class="copyright">图片来源网络，侵删</p>
+    </footer>
+    <!-- 页面缓存 -->
+    <script>
+        // 页面加载完成后注册缓存
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+</body>
+</html>

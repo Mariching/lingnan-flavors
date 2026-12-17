@@ -1,0 +1,415 @@
+/* 广式粥品页样式 */
+
+body {
+    font-family: "思源宋体", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* 页面容器 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #b8860b;
+    letter-spacing: 0.08em;
+}
+
+.container > h1 {
+    margin-bottom: 0;
+}
+
+/* 顶部大图 */
+.hero {
+    width: 100%;
+    height: clamp(300px, 44vw, 640px);
+    background-image: url('../图片/粥.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: #efe6d6;
+}
+
+/* 标题与导语 */
+.page-header {
+    padding: 40px 20px 34px;
+    background: #ffffff;
+    border-bottom: 2px solid #e8dcc6;
+}
+
+/* 页面标题 */
+.page-title {
+    margin: 0;
+    font-size: 48px;
+    letter-spacing: 0.22em;
+    text-indent: 0.22em;
+    color: #b8860b;
+}
+
+/* 标题下划线 */
+.page-title::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    margin: 18px auto 0;
+    background: linear-gradient(90deg, #d9a441, #8b3a32);
+    border-radius: 2px;
+}
+
+/* 说明框 */
+.intro {
+    max-width: 1100px;
+    margin: 28px auto 0;
+    padding: 20px 24px;
+    box-sizing: border-box;
+    border-left: 5px solid #d9a441;
+    border-radius: 8px;
+    background: #fbf6ec;
+    box-shadow: 0 3px 12px rgba(58, 44, 32, 0.07);
+    font-size: 17px;
+    line-height: 2;
+    color: #3a2c20;
+    text-align: justify;
+}
+
+/* 重点词 */
+.intro .hl {
+    font-weight: 700;
+    border-bottom: 2px solid #d9a441;
+}
+
+/* 分节大图 */
+.banner-dish {
+    width: 100%;
+    height: clamp(220px, 31vw, 460px);
+    background-size: cover;
+    background-position: center;
+    background-color: #f0e4d2;
+}
+
+.banner-pidan {
+    background-image: url('../图片/皮bg.jpg');
+}
+
+.banner-jidi {
+    background-image: url('../图片/及第粥bg.jpg');
+}
+
+.banner-tingzai {
+    background-image: url('../图片/艇仔粥bg.jpg');
+}
+
+.banner-niurou {
+    background-image: url('../图片/牛肉粥bg.jpg');
+}
+
+/* 单个美食区块 */
+.food-block {
+    padding-top: 0;
+}
+
+/* 分节间距 */
+.food-block + .food-block {
+    border-top: 10px solid #f3ece0;
+}
+
+/* 正文 */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+}
+
+.content p {
+    max-width: 800px;
+    margin: 20px 0 0;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.9;
+}
+
+.content > p {
+    width: min(1100px, 100%);
+    max-width: none;
+    margin: 5mm 0 3mm;
+}
+
+/* 左图与表单 */
+.tea-spot-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    width: min(1100px, 100%);
+}
+
+/* 粥店推荐 */
+.tea-spot {
+    flex: 1;
+    min-width: 0;
+    margin-top: 8px;
+}
+
+/* 粥店标题 */
+.tea-spot h2 {
+    margin: 0 0 8px;
+    color: #b8860b;
+    text-align: left;
+}
+
+.tea-spot a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 粥店配图 */
+.tea-spot img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.tea-spot a:hover img, .tea-spot a:focus-visible img {
+    outline: 3px solid #b8860b;
+    outline-offset: 3px;
+}
+
+.tea-spot p {
+    margin: 12px 0 0;
+    color: #3a2c20;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* 预约表单 */
+.reservation-form {
+    flex: 0 0 300px;
+    box-sizing: border-box;
+    margin-top: 54px;
+    padding: 22px;
+    border: 1px solid #d8c8ad;
+    border-radius: 8px;
+    background: #fffaf1;
+    box-shadow: 0 4px 14px rgba(58, 44, 32, 0.08);
+}
+
+.reservation-form h2 {
+    margin: 0 0 18px;
+    color: #8b3a32;
+    font-size: 22px;
+}
+
+/* 表单字段 */
+.reservation-field {
+    margin-bottom: 16px;
+}
+
+.reservation-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #3a2c20;
+    font-size: 15px;
+}
+
+/* 表单控件 */
+.reservation-field input, .reservation-field select {
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    border: 1px solid #c8b99e;
+    border-radius: 4px;
+    background: #fff;
+    color: #3a2c20;
+    font: inherit;
+}
+
+.reservation-field input:focus, .reservation-field select:focus {
+    outline: 2px solid #b8860b;
+    outline-offset: 2px;
+}
+
+/* 提交按钮 */
+.reservation-submit {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 4px;
+    background: #8b3a32;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.reservation-submit:hover {
+    background: #702d27;
+}
+
+/* 粥品卡片 */
+.dim-sum-box {
+    width: min(1100px, 100%);
+    box-sizing: border-box;
+    margin-top: 28px;
+    padding: 20px;
+    border: 1px solid #c8b99e;
+    border-radius: 14px;
+    background: #fdfaf3;
+}
+
+/* 卡片区标题 */
+.dim-sum-box h2 {
+    margin: 0 0 18px;
+    color: #b8860b;
+}
+
+/* 卡片列表 */
+.dim-sum-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.dim-sum-card {
+    flex: 1 1 220px;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #c8b99e;
+    border-radius: 12px;
+    background: #fffdf8;
+}
+
+/* 卡片图片 */
+.dim-sum-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* 卡片文字 */
+.dim-sum-card-copy {
+    padding: 14px 16px 18px;
+}
+
+.dim-sum-card h3 {
+    margin: 0 0 8px;
+    color: #b8860b;
+}
+
+.dim-sum-card p {
+    margin: 0;
+    color: #3a2c20;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* 返回链接 */
+.back-link {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* 返回链接文字 */
+.back-link a {
+    color: #b8860b;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* 手机端适配 */
+@media (max-width: 760px) {
+    .hero {
+        height: 240px;
+    }
+
+    .banner-dish {
+        height: 200px;
+    }
+
+    .page-header {
+        padding: 28px 16px 24px;
+    }
+
+    .page-title {
+        font-size: 32px;
+        letter-spacing: 0.12em;
+        text-indent: 0.12em;
+    }
+
+    .page-title::after {
+        width: 70px;
+        margin-top: 12px;
+    }
+
+    .intro {
+        margin: 22px 16px 0;
+        padding: 16px 18px;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .tea-spot-row {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .tea-spot {
+        width: 100%;
+    }
+
+    .reservation-form {
+        flex-basis: auto;
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .dim-sum-box {
+        padding: 16px;
+    }
+
+    .dim-sum-card {
+        flex-basis: 100%;
+    }
+}
+
+/* 页脚 */
+.footer {
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 24px 16px;
+    box-sizing: border-box;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* 小组名 */
+.footer .team {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.footer .copyright {
+    margin-top: 8px;
+    color: #bbb;
+    font-size: 13px;
+}

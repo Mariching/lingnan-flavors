@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>广州早茶_美食详情</title>
+    <link rel="stylesheet" href="../CSS/food-details.css">
+    <link rel="stylesheet" href="../CSS/site-bg.css">
+</head>
+<body>
+    <!-- 顶部横幅 -->
+    <div class="banner"></div>
+    <!-- 主导航 -->
+    <nav class="navbar" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="contents.html">目录</a></li>
+            <li><a href="food_map.html">美食地图</a></li>
+            <li><a href="Featured_cuisine.html" aria-current="page">特色美食</a></li>
+            <li><a href="Personal Profile.html">团队介绍</a></li>
+            <li><a href="material_sources.html">素材来源</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>广州早茶</h1>
+
+        <!-- 早茶介绍 -->
+        <div class="content">
+            <p>
+                广州人喝早茶常说<strong>一盅两件</strong>，就是一壶茶配两三件点心，可以慢慢坐一上午。
+                虾饺、烧卖、凤爪、红米肠都是常见选择，<strong>陶陶居、点都德、白天鹅</strong>等茶楼也各有各的做法和口味。
+                茶楼里人多、声音也杂，不过大家就是喜欢这种热闹。
+            </p>
+            <!-- 早茶视频 -->
+            <video class="intro-video" controls playsinline preload="metadata">
+                <source src="../视频/【广东美食】你听说过广式早茶吗？老广“叹”早茶，叹得不是茶，而是一种生活态度。.mp4" type="video/mp4">
+                您的浏览器不支持播放此视频。
+            </video>
+
+            <!-- 经典点心 -->
+            <section class="dim-sum-box" aria-labelledby="dim-sum-title">
+                <h2 id="dim-sum-title">经典早茶点心</h2>
+                <div class="dim-sum-grid">
+                    <!-- 陶陶居大虾饺 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/虾饺-m.jpg">
+    <img src="../图片/虾饺.jpg" alt="虾饺" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>陶陶居大虾饺</h3>
+                            <p>皮很薄，里面是一整只虾，蒸好后有点透明。咬开有汁，虾肉弹牙，点的人很多。</p>
+                        </div>
+                    </article>
+                    <!-- 金沙红米肠 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/红米肠-m.jpg">
+    <img src="../图片/红米肠.jpg" alt="金沙红米肠" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>金沙红米肠</h3>
+                            <p>用红米浆做皮，里面卷虾仁和脆脆的网皮。外面软，里面脆，蘸一点酱油吃。</p>
+                        </div>
+                    </article>
+                    <!-- 糖沙翁 -->
+                    <article class="dim-sum-card">
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/糖沙翁-m.jpg">
+    <img src="../图片/糖沙翁.jpg" alt="糖沙翁" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>糖沙翁</h3>
+                            <p>面团炸到蓬松，外面裹一层细砂糖，里面是软的。蛋香比较重，偏甜，是老式茶楼里很常见的点心。</p>
+                        </div>
+                    </article>
+                    <!-- 百合酱蒸凤爪 -->
+                    <article class="dim-sum-card">
+                        <!-- 百合酱蒸凤爪 -->
+                        <picture>
+    <source media="(max-width: 700px)" srcset="../图片/凤爪-m.jpg">
+    <img src="../图片/凤爪.jpg" alt="百合酱蒸凤爪" loading="lazy"></picture>
+                        <div class="dim-sum-card-copy">
+                            <h3>百合酱蒸凤爪</h3>
+                            <p>凤爪先炸再蒸，皮和筋都蒸软了，吸满百合酱。味道咸中带甜，啃起来脱骨。</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 茶楼推荐与预约 -->
+            <div class="tea-spot-row">
+                <section class="dim-sum-box tea-shop-box" aria-labelledby="tea-shop-title">
+                    <h2 id="tea-shop-title">经典茶楼推荐</h2>
+                    <div class="dim-sum-grid">
+                        <!-- 陶陶居 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/陶陶居.jpg" alt="陶陶居茶楼" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>陶陶居</h3>
+                                <p>陶陶居是西关的老字号，店里有满洲窗和岭南风格的装修，很多人会专门来拍照。点心既有传统款，也有酥皮水牛奶菠萝包、大虾饺这类新做法，吃完还能买手信。不同分店出品有些差别，节假日排队久、大厅比较吵，高峰期上菜会慢一些。</p>
+                            </div>
+                        </article>
+                        <!-- 点都德 -->
+                        <article class="dim-sum-card">
+                            <img src="../图片/点都德.jpg" alt="点都德茶楼" loading="lazy">
+                            <div class="dim-sum-card-copy">
+                                <h3>点都德</h3>
+                                <p>点都德是连锁茶楼，广州很多商圈都有，交通方便，全天都能喝茶吃点，扫码点单也省事。出品比较稳定，金沙红米肠、豉汁凤爪点的人多，价格不算高。店里商业化一些，少了点老茶楼的感觉，高峰期也要排队。</p>
+                            </div>
+                        </article>
+                        <!-- 白天鹅 -->
+                        <article class="dim-sum-card">
+                            <picture>
+    <source media="(max-width: 700px)" srcset="../图片/白天鹅-m.jpg">
+    <img src="../图片/白天鹅.jpg" alt="白天鹅宾馆庭院" loading="lazy"></picture>
+                            <div class="dim-sum-card-copy">
+                                <h3>白天鹅</h3>
+                                <p>白天鹅宏图府在沙面，靠白鹅潭，环境好，服务也比较细。点心做得精致，榄仁萨其马、羊城虾饺口碑不错。人均消费偏高，热门时段等位时间长，江景位也不多。</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+                <!-- 预约表单 -->
+                <form class="reservation-form">
+                    <h2>早茶预约</h2>
+                    <div class="reservation-field">
+                        <label for="reservation-nickname">昵称</label>
+                        <input id="reservation-nickname" name="nickname" type="text" placeholder="请输入您的昵称" autocomplete="nickname" required>
+                    </div>
+                    <div class="reservation-field">
+                        <label for="reservation-phone">电话</label>
+                        <input id="reservation-phone" name="phone" type="tel" placeholder="请输入联系电话" autocomplete="tel" required>
+                    </div>
+                    <div class="reservation-field">
+                        <label for="reservation-store">预约门店</label>
+                        <select id="reservation-store" name="store" required>
+                            <option value="" selected disabled>请选择门店</option>
+                            <option value="陶陶居">陶陶居</option>
+                            <option value="白天鹅">白天鹅</option>
+                            <option value="点都德">点都德</option>
+                        </select>
+                    </div>
+                    <div class="reservation-field">
+                        <label for="reservation-time">预约时间</label>
+                        <input id="reservation-time" name="time" type="datetime-local" required>
+                    </div>
+                    <button class="reservation-submit" type="submit">提交预约</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- 返回链接 -->
+        <div class="back-link">
+            <a href="Featured_cuisine.html">&larr; 返回特色美食</a>
+        </div>
+    </div>
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="team">岭南味道 · 网页制作小组</p>
+        <p>人工智能学院 · 计算机科学与技术专业</p>
+        <p>组长：徐叶希 · 学号 202525040438 成员：万贻婷 · 学号 202525040432</p>
+        <p>成员：徐誉函 · 学号 202425400107 成员：刘嘉强 · 学号 202523090725</p>
+        <p class="footer-note">设计日期：2026年12月 ｜ <a href="material_sources.html">图片与视频素材来源说明</a></p>
+        <p class="copyright">图片来源网络，侵删</p>
+    </footer>
+    <!-- 预约时间 -->
+    <script>
+        // 预约时间默认当前时间，点击可改选
+        (function () {
+            var now = new Date();
+            var pad = function (n) { return n < 10 ? '0' + n : n; };
+            var value = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()) + 'T' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+
+            document.querySelectorAll('input[type="datetime-local"]').forEach(function (input) {
+                input.value = value;
+                input.min = value;
+            });
+        })();
+    </script>
+    <!-- 页面缓存 -->
+    <script>
+        // 页面加载完成后注册缓存
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+</body>
+</html>

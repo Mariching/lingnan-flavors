@@ -1,0 +1,187 @@
+/* 全站公用样式：背景、中间纸面、导航、页脚 */
+
+html {
+    background-color: #fbf4e5;
+}
+
+/* 全站底图 */
+body {
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    background: linear-gradient(rgba(255, 251, 243, 0.42), rgba(255, 251, 243, 0.42)), #fbf4e5 url("../图片/插图/site-bg.webp") center center / cover no-repeat fixed !important;
+}
+
+/* 中间米白纸面 */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    z-index: 0;
+    width: min(1240px, 100%);
+    box-sizing: border-box;
+    transform: translateX(-50%);
+    background-color: #fff8e8;
+    border-right: 1px solid rgba(184, 134, 11, 0.28);
+    border-left: 1px solid rgba(184, 134, 11, 0.28);
+    box-shadow: 0 0 38px rgba(80, 55, 25, 0.16);
+    pointer-events: none;
+}
+
+/* 内容放在纸面上方 */
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* 页面小标题 */
+.page-kicker, .page-subtitle {
+    width: fit-content;
+    max-width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 4px 16px;
+    border-radius: 999px;
+    background-color: #fff8e8;
+}
+
+/* 详情页页眉 */
+.page-header {
+    background-color: transparent;
+    border-bottom: 0;
+}
+
+/* 详情页大标题 */
+.container > h1 {
+    width: fit-content;
+    max-width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 2px 18px 6px;
+    border-radius: 10px;
+    background-color: #fff8e8;
+}
+
+/* 详情页分节大图 */
+.banner-dish, .banner-changfen, .banner-hefen {
+    position: relative;
+    isolation: isolate;
+    width: min(1100px, calc(100% - 48px));
+    margin: 30px auto 8px;
+    border: 1px solid rgba(126, 86, 40, 0.16);
+    border-radius: 20px;
+    box-shadow: 0 16px 34px rgba(80, 55, 25, 0.18);
+    overflow: hidden;
+}
+
+/* 图片边缘渐隐 */
+.banner-dish::after, .banner-changfen::after, .banner-hefen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient( to bottom, rgba(255, 248, 232, 0.12) 0%, rgba(255, 248, 232, 0) 16%, rgba(255, 248, 232, 0) 82%, rgba(255, 248, 232, 0.28) 100% );
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.24);
+    pointer-events: none;
+}
+
+/* 去掉分节之间的分隔线 */
+.food-block + .food-block {
+    border-top: 0;
+}
+
+/* 导航栏 */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+}
+
+/* 导航列表 */
+.navbar ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    margin: 0 12px;
+}
+
+/* 导航链接 */
+.navbar a {
+    display: inline-block;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #555;
+}
+
+/* 当前页高亮 */
+.navbar a[aria-current="page"] {
+    background-color: #b3261e !important;
+    color: #fff !important;
+}
+
+/* 页脚 */
+.footer p {
+    margin: 0;
+}
+
+/* 小组名 */
+.footer .team {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* 设计日期与来源 */
+.footer .footer-note {
+    margin-top: 8px;
+    color: #e6d7b8;
+    font-size: 13px;
+}
+
+.footer .footer-note a {
+    color: #ffe3a3;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer .footer-note a:hover {
+    color: #fff;
+}
+
+@media (max-width: 900px) {
+    .navbar li {
+        margin: 0 4px;
+    }
+
+    .navbar a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+}
+
+/* 图片容器 */
+picture {
+    display: contents;
+}

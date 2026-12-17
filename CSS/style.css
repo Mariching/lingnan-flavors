@@ -1,0 +1,493 @@
+/* 旧版通用样式，当前页面未引用 */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* 导航栏 */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #555;
+}
+
+/* 顶部横幅 */
+.banner {
+    width: 100%;
+    height: 250px;
+    background-image: url('../图片/gz.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* 特色美食页内容 */
+.content {
+    padding: 20px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.content h1 {
+    text-align: center;
+    color: #333;
+}
+
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.top-section .left, .top-section .middle, .top-section .right {
+    flex: 1;
+    margin: 0 10px;
+}
+
+.top-section .left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.middle {
+    text-align: center;
+}
+
+.middle img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.middle a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.middle a:hover {
+    text-decoration: underline;
+}
+
+.right ul {
+    list-style: none;
+    padding: 0;
+}
+
+.right li {
+    margin: 10px 0;
+}
+
+.bottom-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom-section .block {
+    flex: 1;
+    margin: 0 10px;
+    text-align: center;
+}
+
+.bottom-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.bottom-section a {
+    display: block;
+    color: #007bff;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+.bottom-section a:hover {
+    text-decoration: underline;
+}
+
+/* 首页内容 */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.banner-middle {
+    width: 75%;
+    height: 250px;
+    background-image: url('../图片/gz.jpg');
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.news {
+    position: absolute;
+    bottom: -175px;
+    left: 0;
+    width: 30%;
+    height: 150px;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.news img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.news p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.news a {
+    color: blue;
+    text-decoration: underline;
+}
+
+.intro {
+    position: absolute;
+    bottom: -175px;
+    right: 0;
+    width: 65%;
+    height: 150px;
+    background-color: #f0f0ff;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 500px rgba(0, 0, 0, 0.1);
+}
+
+.intro p {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.intro .images {
+    display: flex;
+    gap: 10px;
+}
+
+.intro .images img {
+    width: 30%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* 详情页内容 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.container h1 {
+    text-align: center;
+    color: #333;
+}
+
+.container .banner {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.content img {
+    width: 80%;
+    border-radius: 10px;
+}
+
+.content p {
+    max-width: 800px;
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: justify;
+}
+
+.back-link {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.back-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    width: 75%;
+    margin: auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.directory {
+    width: 30%;
+    position: sticky;
+    top: 90px;
+    height: calc(100vh - 90px);
+    overflow-y: auto;
+    padding-right: 20px;
+}
+
+.directory h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.directory ul {
+    list-style: none;
+    padding: 0;
+}
+
+.directory ul li {
+    margin-bottom: 10px;
+}
+
+.directory ul li a {
+    text-decoration: none;
+    color: #007BFF;
+    transition: color 0.3s;
+}
+
+.directory ul li a:hover {
+    color: #0056b3;
+}
+
+.content-area {
+    width: 70%;
+}
+
+.content-area video {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.content-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+}
+
+.content-box img {
+    width: 40%;
+    height: auto;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+
+.content-box .text-content {
+    flex: 1;
+    line-height: 1.6;
+}
+
+.content-box .text-content h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.content-box .text-content p {
+    margin: 10px 0;
+}
+
+.content-area > div {
+    scroll-margin-top: 90px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    max-width: 1200px;
+}
+
+.left-section {
+    width: 40%;
+    padding: 20px;
+}
+
+.table {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.table h2 {
+    margin: 10px 0;
+}
+
+.table p {
+    font-size: 20px;
+    margin: 0;
+    color: #333;
+}
+
+.info {
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.right-section {
+    width: 50%;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-left: 30px;
+}
+
+.right-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.right-section ul {
+    list-style: none;
+    padding: 0;
+    line-height: 2;
+}
+
+.right-section ul li::before {
+    content: '\2022';
+    color: #555;
+    margin-right: 10px;
+}
+
+/* 页脚 */
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+.content h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.spot-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.spot {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+    padding: 15px;
+}
+
+.spot img {
+    width: 250px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+.spot-text {
+    flex: 1;
+    text-align: left;
+}
+
+.spot-text h2 {
+    color: #c00;
+    margin: 0 0 10px;
+}
+
+.spot-text p {
+    margin: 0 0 10px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.spot-text a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.spot-text a:hover {
+    text-decoration: underline;
+}

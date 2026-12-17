@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>广州味道 · 主页</title>
+    <link rel="preload" as="image" href="../图片/插图/home-m.webp" media="(max-width: 700px)">
+    <link rel="preload" as="image" href="../图片/插图/home.webp" media="(min-width: 701px)">
+    <link rel="stylesheet" href="../CSS/ai-pages.css">
+    <link rel="stylesheet" href="../CSS/site-bg.css">
+</head>
+<body class="page-home">
+    <!-- 顶部横幅 -->
+    <div class="banner"></div>
+
+    <!-- 主导航 -->
+    <nav class="navbar" aria-label="主导航">
+        <ul>
+            <li><a href="index.html" aria-current="page">主页</a></li>
+            <li><a href="contents.html">目录</a></li>
+            <li><a href="food_map.html">美食地图</a></li>
+            <li><a href="Featured_cuisine.html">特色美食</a></li>
+            <li><a href="Personal Profile.html">团队介绍</a></li>
+            <li><a href="material_sources.html">素材来源</a></li>
+        </ul>
+    </nav>
+
+    <!-- 首页内容 -->
+    <main class="content">
+        <h1>广州味道</h1>
+
+        <!-- 排行榜 -->
+        <div class="rank-bar">
+            <span class="rank-title">美食排行榜</span>
+            <span class="rank-item">1. 广州早茶</span>
+            <span class="rank-item">2. 沙河粉</span>
+            <span class="rank-item">3. 白切鸡</span>
+            <span class="rank-item">4. 肠粉</span>
+        </div>
+
+        <!-- 今日推荐 -->
+        <section class="food-box">
+            <!-- 推荐主图 -->
+            <div class="box-main">
+                <div class="box-head">
+                    <h2>今日推荐 · 广府一日</h2>
+                    <span class="tag">晨起饮茶 · 斩料加餸 · 糖水收尾</span>
+                </div>
+                <picture>
+    <source media="(max-width: 700px)" srcset="../图片/插图/home-m.webp">
+    <img class="media-img" src="../图片/插图/home.webp" alt="Q版广州美食插画：广州塔、骑楼、木棉花与虾饺、烧鹅、云吞面等广府美食"></picture>
+            </div>
+
+            <!-- 推荐文字 -->
+            <aside class="box-side">
+                <div class="side-card">
+                    <h3>翻翻目录</h3>
+                    <p class="hint">目录里有粥粉、烧腊、早茶和甜点</p>
+                    <p>早上喝茶，中午吃粥粉或烧腊，下午再来碗糖水。网站里把这些内容按类别整理好了。</p>
+                    <div class="hero-actions">
+                        <a class="btn-primary" href="contents.html">翻开目录</a>
+                        <a class="text-link" href="food_map.html">展开美食地图 →</a>
+                        <a class="text-link" href="Featured_cuisine.html">进入特色美食总览 →</a>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- 页面入口 -->
+        <div class="entry-grid">
+            <!-- 目录入口 -->
+            <a class="entry-card" href="contents.html">
+                <picture>
+    <source media="(max-width: 700px)" srcset="../图片/插图/catalog-m.webp">
+    <img src="../图片/插图/catalog.webp" alt="Q版目录插画：摊开的线装书册与可爱的广府美食小伙伴" loading="lazy"></picture>
+                <div class="entry-copy">
+                    <h3>目录 · 页面导览</h3>
+                    <p>粥粉、烧腊、早茶和糖水都整理在这页，点开就能看。</p>
+                    <span class="entry-more">翻开目录 →</span>
+                </div>
+            </a>
+
+            <!-- 地图入口 -->
+            <a class="entry-card" href="food_map.html">
+                <picture>
+    <source media="(max-width: 700px)" srcset="../图片/插图/food-map-m.webp">
+    <img src="../图片/插图/food-map.webp" alt="Q版手绘广州美食地图：珠江、广州塔、骑楼与广府美食小伙伴" loading="lazy"></picture>
+                <div class="entry-copy">
+                    <h3>美食地图 · 手绘路线</h3>
+                    <p>地图上画了珠江、骑楼和几家老店，可以照着路线找吃的。</p>
+                    <span class="entry-more">展开地图 →</span>
+                </div>
+            </a>
+
+            <!-- 特色美食入口 -->
+            <a class="entry-card" href="Featured_cuisine.html">
+                <picture>
+    <source media="(max-width: 700px)" srcset="../图片/插图/roast-goose-m.webp">
+    <img src="../图片/插图/roast-goose.webp" alt="Q版广式烧鹅插画" loading="lazy"></picture>
+                <div class="entry-copy">
+                    <h3>特色美食 · 四类味道</h3>
+                    <p>粥粉、烧腊、早茶和甜点放在同一页，方便一次看完。</p>
+                    <span class="entry-more">进入总览 →</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- 四类美食 -->
+        <h2 class="route-title">四类常见的广州味</h2>
+        <div class="dish-grid">
+            <!-- 特色粥粉 -->
+            <article class="dish-card">
+                <picture>
+    <source media="(max-width: 700px)" srcset="../图片/food4-m.jpg">
+    <img src="../图片/food4.jpg" alt="沙河粉" loading="lazy"></picture>
+                <div class="dish-copy">
+                    <h3>特色粥粉</h3>
+                    <p>生滚粥、沙河粉、布拉肠，都是常见的早餐和夜宵。</p>
+                    <a href="food_details1.html">细看粥品 →</a>
+                    ｜
+                    <a href="food_details3.html">细看粉类 →</a>
+                </div>
+            </article>
+            <!-- 烧腊 -->
+            <article class="dish-card">
+                <picture>
+    <source media="(max-width: 700px)" srcset="../图片/烧鹅-m.jpg">
+    <img src="../图片/烧鹅.jpg" alt="广式烧鹅" loading="lazy"></picture>
+                <div class="dish-copy">
+                    <h3>烧腊</h3>
+                    <p>烧鹅、叉烧、烧鸭、白切鸡，有的偏甜，有的咸香。</p>
+                    <a href="food_details2.html">细看烧腊 →</a>
+                </div>
+            </article>
+            <!-- 广州早茶 -->
+            <article class="dish-card">
+                <img src="../图片/food2.jpg" alt="广州早茶" loading="lazy">
+                <div class="dish-copy">
+                    <h3>广州早茶</h3>
+                    <p>虾饺、烧卖、凤爪、红米肠，都是茶楼里常点的。</p>
+                    <a href="food_details.html">细看早茶 →</a>
+                </div>
+            </article>
+            <!-- 广府甜点 -->
+            <article class="dish-card">
+                <img src="../图片/双皮奶.webp" alt="双皮奶" loading="lazy">
+                <div class="dish-copy">
+                    <h3>广府甜点</h3>
+                    <p>双皮奶、姜撞奶、绿豆沙、芝麻糊，饭后或夜里来一碗都合适。</p>
+                    <a href="food_details4.html">细看甜点 →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="team">岭南味道 · 网页制作小组</p>
+        <p>人工智能学院 · 计算机科学与技术专业</p>
+        <p>组长：徐叶希 · 学号 202525040438 成员：万贻婷 · 学号 202525040432</p>
+        <p>成员：徐誉函 · 学号 202425400107 成员：刘嘉强 · 学号 202523090725</p>
+        <p class="footer-note">设计日期：2026年12月 ｜ <a href="material_sources.html">图片与视频素材来源说明</a></p>
+        <p class="copyright">图片来源网络，侵删</p>
+    </footer>
+    <!-- 页面缓存 -->
+    <script>
+        // 页面加载完成后注册缓存
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+</body>
+</html>
